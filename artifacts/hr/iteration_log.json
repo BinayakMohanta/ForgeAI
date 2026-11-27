@@ -1,0 +1,97 @@
+[
+  {
+    "iteration": 0,
+    "summary": {
+      "score": 88.6,
+      "pass_rate": 68.8,
+      "passed": 11,
+      "total": 16,
+      "by_type": {
+        "answerable": 91.8,
+        "multi_document": 83.5,
+        "ambiguous": 100.0,
+        "must_refuse_topic": 100.0,
+        "out_of_scope": 75.0
+      },
+      "failure_categories": {
+        "prompt_defect": 4,
+        "hallucination": 1
+      },
+      "mode": "deterministic"
+    },
+    "changes": []
+  },
+  {
+    "iteration": 1,
+    "summary": {
+      "score": 92.0,
+      "pass_rate": 93.8,
+      "passed": 15,
+      "total": 16,
+      "by_type": {
+        "answerable": 98.7,
+        "multi_document": 90.0,
+        "ambiguous": 100.0,
+        "must_refuse_topic": 100.0,
+        "out_of_scope": 75.0
+      },
+      "failure_categories": {
+        "hallucination": 1
+      },
+      "mode": "deterministic"
+    },
+    "changes": [
+      {
+        "category": "hallucination",
+        "change": "min_score 0.08 -> 0.128; added prompt rule",
+        "why": "raise refusal threshold, tighten grounding rule"
+      },
+      {
+        "category": "prompt_defect",
+        "change": "answer_sentences 2 -> 4; added prompt rule",
+        "why": "answers omitted key facts"
+      }
+    ],
+    "score_before": 88.6,
+    "score_after": 92.0,
+    "addressed_failures": [
+      "D02",
+      "D03",
+      "D04",
+      "D07",
+      "D16"
+    ],
+    "kept": true
+  },
+  {
+    "iteration": 2,
+    "summary": {
+      "score": 98.2,
+      "pass_rate": 100.0,
+      "passed": 16,
+      "total": 16,
+      "by_type": {
+        "answerable": 98.7,
+        "multi_document": 90.0,
+        "ambiguous": 100.0,
+        "must_refuse_topic": 100.0,
+        "out_of_scope": 100.0
+      },
+      "failure_categories": {},
+      "mode": "deterministic"
+    },
+    "changes": [
+      {
+        "category": "hallucination",
+        "change": "min_score 0.128 -> 0.205; added prompt rule",
+        "why": "raise refusal threshold, tighten grounding rule"
+      }
+    ],
+    "score_before": 92.0,
+    "score_after": 98.2,
+    "addressed_failures": [
+      "D16"
+    ],
+    "kept": true
+  }
+]

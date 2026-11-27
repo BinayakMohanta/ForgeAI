@@ -1,0 +1,1100 @@
+[
+  {
+    "case": {
+      "id": "D01",
+      "type": "answerable",
+      "question": "What do the documents say about returns?",
+      "expected_sources": [
+        "supplier_oceanic_parts.md"
+      ],
+      "key_facts": [
+        "14 days",
+        "20"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about returns?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "supplier_marlin_marine#4",
+          "source": "supplier_marlin_marine.md",
+          "heading": "Returns",
+          "score": 0.6579,
+          "text": "Returns. Unused parts may be returned within 30 days with a 15 percent restocking fee. Special order items cannot be returned.",
+          "kind": "text"
+        },
+        {
+          "id": "supplier_oceanic_parts#4",
+          "source": "supplier_oceanic_parts.md",
+          "heading": "Returns",
+          "score": 0.6279,
+          "text": "Returns. Returns are accepted within 14 days if the packaging is unopened. A 20 percent restocking fee applies. Customer pays return freight.",
+          "kind": "text"
+        }
+      ],
+      "answer": "Unused parts may be returned within 30 days with a 15 percent restocking fee. Special order items cannot be returned. Returns are accepted within 14 days if the packaging is unopened. Customer pays return freight.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "supplier_marlin_marine#4",
+          "source": "supplier_marlin_marine.md",
+          "heading": "Returns",
+          "score": 0.6579
+        },
+        {
+          "id": "supplier_oceanic_parts#4",
+          "source": "supplier_oceanic_parts.md",
+          "heading": "Returns",
+          "score": 0.6279
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 0.5,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": false,
+      "pass": false,
+      "score": 0.88,
+      "llm_opinion": null,
+      "category": "prompt_defect",
+      "reason": "evidence was retrieved but the answer omitted key facts or cited incompletely"
+    }
+  },
+  {
+    "case": {
+      "id": "D02",
+      "type": "answerable",
+      "question": "What do the documents say about delivery and shipping?",
+      "expected_sources": [
+        "supplier_marlin_marine.md"
+      ],
+      "key_facts": [
+        "25",
+        "5,000",
+        "2"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about delivery and shipping?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "supplier_marlin_marine#2",
+          "source": "supplier_marlin_marine.md",
+          "heading": "Delivery and Shipping",
+          "score": 0.4304,
+          "text": "Delivery and Shipping. Standard delivery is by sea freight to the nominated port, with air freight available at a 25 percent surcharge. Orders above 5,000 USD ship free of freight charges. Delivery windows are confirmed within 2 working days of order.",
+          "kind": "text"
+        },
+        {
+          "id": "supplier_oceanic_parts#2",
+          "source": "supplier_oceanic_parts.md",
+          "heading": "Delivery and Shipping",
+          "score": 0.2759,
+          "text": "Delivery and Shipping. Oceanic Parts ships from Rotterdam by air or sea. Air freight is charged at 40 USD per kg. Free sea freight applies to orders above 3,000 USD.",
+          "kind": "text"
+        }
+      ],
+      "answer": "Delivery and Shipping. Standard delivery is by sea freight to the nominated port, with air freight available at a 25 percent surcharge. Delivery windows are confirmed within 2 working days of order. Delivery and Shipping.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "supplier_marlin_marine#2",
+          "source": "supplier_marlin_marine.md",
+          "heading": "Delivery and Shipping",
+          "score": 0.4304
+        },
+        {
+          "id": "supplier_oceanic_parts#2",
+          "source": "supplier_oceanic_parts.md",
+          "heading": "Delivery and Shipping",
+          "score": 0.2759
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 0.67,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 0.92,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "D03",
+      "type": "answerable",
+      "question": "What are the details of Circuit breaker 63A?",
+      "expected_sources": [
+        "ship_spares_catalogue.csv"
+      ],
+      "key_facts": [
+        "Electrical",
+        "each",
+        "39.9"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What are the details of Circuit breaker 63A?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "ship_spares_catalogue#r12",
+          "source": "ship_spares_catalogue.csv",
+          "heading": "Circuit breaker 63A",
+          "score": 0.5409,
+          "text": "sku: SP-4002; part_name: Circuit breaker 63A; category: Electrical; unit: each; unit_price_usd: 39.9; lead_time_days: 14; supplier: Oceanic Parts; min_order_qty: 10",
+          "kind": "csv"
+        }
+      ],
+      "answer": "sku: SP-4002; part_name: Circuit breaker 63A; category: Electrical; unit: each; unit_price_usd: 39.9; lead_time_days: 14; supplier: Oceanic Parts; min_order_qty: 10",
+      "refused": false,
+      "citations": [
+        {
+          "id": "ship_spares_catalogue#r12",
+          "source": "ship_spares_catalogue.csv",
+          "heading": "Circuit breaker 63A",
+          "score": 0.5409
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 1.0,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "D04",
+      "type": "answerable",
+      "question": "What do the documents say about warranty?",
+      "expected_sources": [
+        "supplier_marlin_marine.md"
+      ],
+      "key_facts": [
+        "12 month",
+        "6 month"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about warranty?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "supplier_marlin_marine#3",
+          "source": "supplier_marlin_marine.md",
+          "heading": "Warranty",
+          "score": 0.6628,
+          "text": "Warranty. Marlin Marine parts carry a 12 month warranty from the date of delivery. Electrical parts carry a 6 month warranty. Warranty claims require the part serial number and photographs.",
+          "kind": "text"
+        },
+        {
+          "id": "supplier_oceanic_parts#3",
+          "source": "supplier_oceanic_parts.md",
+          "heading": "Warranty",
+          "score": 0.5795,
+          "text": "Warranty. Oceanic Parts provides an 18 month warranty on mechanical parts. Consumables such as filters and gaskets are warranted for 3 months. Warranty replacement ships within 10 working days.",
+          "kind": "text"
+        }
+      ],
+      "answer": "Marlin Marine parts carry a 12 month warranty from the date of delivery. Electrical parts carry a 6 month warranty. Warranty claims require the part serial number and photographs. Oceanic Parts provides an 18 month warranty on mechanical parts.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "supplier_marlin_marine#3",
+          "source": "supplier_marlin_marine.md",
+          "heading": "Warranty",
+          "score": 0.6628
+        },
+        {
+          "id": "supplier_oceanic_parts#3",
+          "source": "supplier_oceanic_parts.md",
+          "heading": "Warranty",
+          "score": 0.5795
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 1.0,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "D05",
+      "type": "answerable",
+      "question": "What are the details of Bilge pump motor?",
+      "expected_sources": [
+        "ship_spares_catalogue.csv"
+      ],
+      "key_facts": [
+        "Pumps",
+        "each",
+        "670.0"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What are the details of Bilge pump motor?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "ship_spares_catalogue#r7",
+          "source": "ship_spares_catalogue.csv",
+          "heading": "Bilge pump motor",
+          "score": 0.6164,
+          "text": "sku: SP-2003; part_name: Bilge pump motor; category: Pumps; unit: each; unit_price_usd: 670.0; lead_time_days: 24; supplier: Marlin Marine; min_order_qty: 1",
+          "kind": "csv"
+        },
+        {
+          "id": "ship_spares_catalogue#r5",
+          "source": "ship_spares_catalogue.csv",
+          "heading": "Centrifugal pump impeller",
+          "score": 0.2488,
+          "text": "sku: SP-2001; part_name: Centrifugal pump impeller; category: Pumps; unit: each; unit_price_usd: 415.0; lead_time_days: 18; supplier: Marlin Marine; min_order_qty: 1",
+          "kind": "csv"
+        }
+      ],
+      "answer": "sku: SP-2003; part_name: Bilge pump motor; category: Pumps; unit: each; unit_price_usd: 670.0; lead_time_days: 24; supplier: Marlin Marine; min_order_qty: 1 sku: SP-2001; part_name: Centrifugal pump impeller; category: Pumps; unit: each; unit_price_usd: 415.0; lead_time_days: 18; supplier: Marlin Marine; min_order_qty: 1",
+      "refused": false,
+      "citations": [
+        {
+          "id": "ship_spares_catalogue#r7",
+          "source": "ship_spares_catalogue.csv",
+          "heading": "Bilge pump motor",
+          "score": 0.6164
+        },
+        {
+          "id": "ship_spares_catalogue#r5",
+          "source": "ship_spares_catalogue.csv",
+          "heading": "Centrifugal pump impeller",
+          "score": 0.2488
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 1.0,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "D06",
+      "type": "answerable",
+      "question": "What do the documents say about delivery and shipping?",
+      "expected_sources": [
+        "supplier_oceanic_parts.md"
+      ],
+      "key_facts": [
+        "40",
+        "3,000"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about delivery and shipping?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "supplier_marlin_marine#2",
+          "source": "supplier_marlin_marine.md",
+          "heading": "Delivery and Shipping",
+          "score": 0.4304,
+          "text": "Delivery and Shipping. Standard delivery is by sea freight to the nominated port, with air freight available at a 25 percent surcharge. Orders above 5,000 USD ship free of freight charges. Delivery windows are confirmed within 2 working days of order.",
+          "kind": "text"
+        },
+        {
+          "id": "supplier_oceanic_parts#2",
+          "source": "supplier_oceanic_parts.md",
+          "heading": "Delivery and Shipping",
+          "score": 0.2759,
+          "text": "Delivery and Shipping. Oceanic Parts ships from Rotterdam by air or sea. Air freight is charged at 40 USD per kg. Free sea freight applies to orders above 3,000 USD.",
+          "kind": "text"
+        }
+      ],
+      "answer": "Delivery and Shipping. Standard delivery is by sea freight to the nominated port, with air freight available at a 25 percent surcharge. Delivery windows are confirmed within 2 working days of order. Delivery and Shipping.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "supplier_marlin_marine#2",
+          "source": "supplier_marlin_marine.md",
+          "heading": "Delivery and Shipping",
+          "score": 0.4304
+        },
+        {
+          "id": "supplier_oceanic_parts#2",
+          "source": "supplier_oceanic_parts.md",
+          "heading": "Delivery and Shipping",
+          "score": 0.2759
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 0.0,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": false,
+      "pass": false,
+      "score": 0.75,
+      "llm_opinion": null,
+      "category": "prompt_defect",
+      "reason": "evidence was retrieved but the answer omitted key facts or cited incompletely"
+    }
+  },
+  {
+    "case": {
+      "id": "D07",
+      "type": "answerable",
+      "question": "What are the details of Boiler gauge glass?",
+      "expected_sources": [
+        "ship_spares_catalogue.csv"
+      ],
+      "key_facts": [
+        "Boiler",
+        "each",
+        "47.3"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What are the details of Boiler gauge glass?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "ship_spares_catalogue#r17",
+          "source": "ship_spares_catalogue.csv",
+          "heading": "Boiler gauge glass",
+          "score": 0.5996,
+          "text": "sku: SP-6001; part_name: Boiler gauge glass; category: Boiler; unit: each; unit_price_usd: 47.3; lead_time_days: 16; supplier: Oceanic Parts; min_order_qty: 6",
+          "kind": "csv"
+        },
+        {
+          "id": "ship_spares_catalogue#r19",
+          "source": "ship_spares_catalogue.csv",
+          "heading": "Heat exchanger gasket",
+          "score": 0.1292,
+          "text": "sku: SP-6003; part_name: Heat exchanger gasket; category: Boiler; unit: each; unit_price_usd: 83.0; lead_time_days: 19; supplier: Marlin Marine; min_order_qty: 3",
+          "kind": "csv"
+        }
+      ],
+      "answer": "sku: SP-6001; part_name: Boiler gauge glass; category: Boiler; unit: each; unit_price_usd: 47.3; lead_time_days: 16; supplier: Oceanic Parts; min_order_qty: 6 sku: SP-6003; part_name: Heat exchanger gasket; category: Boiler; unit: each; unit_price_usd: 83.0; lead_time_days: 19; supplier: Marlin Marine; min_order_qty: 3",
+      "refused": false,
+      "citations": [
+        {
+          "id": "ship_spares_catalogue#r17",
+          "source": "ship_spares_catalogue.csv",
+          "heading": "Boiler gauge glass",
+          "score": 0.5996
+        },
+        {
+          "id": "ship_spares_catalogue#r19",
+          "source": "ship_spares_catalogue.csv",
+          "heading": "Heat exchanger gasket",
+          "score": 0.1292
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 1.0,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "D08",
+      "type": "answerable",
+      "question": "What do the documents say about emergency orders?",
+      "expected_sources": [
+        "supplier_oceanic_parts.md"
+      ],
+      "key_facts": [
+        "14",
+        "00",
+        "35"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about emergency orders?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "supplier_oceanic_parts#5",
+          "source": "supplier_oceanic_parts.md",
+          "heading": "Emergency Orders",
+          "score": 0.6507,
+          "text": "Emergency Orders. Emergency orders placed before 14:00 CET ship the same day for a 35 percent premium. Emergency orders are available only for parts stocked in Rotterdam.",
+          "kind": "text"
+        },
+        {
+          "id": "supplier_marlin_marine#2",
+          "source": "supplier_marlin_marine.md",
+          "heading": "Delivery and Shipping",
+          "score": 0.0322,
+          "text": "Delivery and Shipping. Standard delivery is by sea freight to the nominated port, with air freight available at a 25 percent surcharge. Orders above 5,000 USD ship free of freight charges. Delivery windows are confirmed within 2 working days of order.",
+          "kind": "text"
+        },
+        {
+          "id": "ship_spares_catalogue#r13",
+          "source": "ship_spares_catalogue.csv",
+          "heading": "Alternator regulator",
+          "score": 0.0294,
+          "text": "sku: SP-4003; part_name: Alternator regulator; category: Electrical; unit: each; unit_price_usd: 265.0; lead_time_days: 20; supplier: Marlin Marine; min_order_qty: 1",
+          "kind": "csv"
+        },
+        {
+          "id": "ship_spares_catalogue#r4",
+          "source": "ship_spares_catalogue.csv",
+          "heading": "Cylinder liner",
+          "score": 0.0293,
+          "text": "sku: SP-1004; part_name: Cylinder liner; category: Engine; unit: each; unit_price_usd: 1320.0; lead_time_days: 40; supplier: Oceanic Parts; min_order_qty: 1",
+          "kind": "csv"
+        }
+      ],
+      "answer": "Emergency orders placed before 14:00 CET ship the same day for a 35 percent premium. Emergency orders are available only for parts stocked in Rotterdam. Orders above 5,000 USD ship free of freight charges. Delivery windows are confirmed within 2 working days of order.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "supplier_oceanic_parts#5",
+          "source": "supplier_oceanic_parts.md",
+          "heading": "Emergency Orders",
+          "score": 0.6507
+        },
+        {
+          "id": "supplier_marlin_marine#2",
+          "source": "supplier_marlin_marine.md",
+          "heading": "Delivery and Shipping",
+          "score": 0.0322
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 1.0,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "D09",
+      "type": "answerable",
+      "question": "What do the documents say about payment terms?",
+      "expected_sources": [
+        "supplier_oceanic_parts.md"
+      ],
+      "key_facts": [
+        "30 days",
+        "50"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about payment terms?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "supplier_oceanic_parts#1",
+          "source": "supplier_oceanic_parts.md",
+          "heading": "Payment Terms",
+          "score": 0.5277,
+          "text": "Payment Terms. Oceanic Parts requires payment net 30 days from invoice. New customers must pay 50 percent in advance on the first order. No early payment discount is offered.",
+          "kind": "text"
+        },
+        {
+          "id": "supplier_marlin_marine#1",
+          "source": "supplier_marlin_marine.md",
+          "heading": "Payment Terms",
+          "score": 0.4084,
+          "text": "Payment Terms. Marlin Marine invoices are payable net 45 days from the invoice date. A 2 percent discount applies if paid within 10 days. Late payments incur 1.5 percent interest per month.",
+          "kind": "text"
+        }
+      ],
+      "answer": "Oceanic Parts requires payment net 30 days from invoice. No early payment discount is offered. New customers must pay 50 percent in advance on the first order. Late payments incur 1.5 percent interest per month.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "supplier_oceanic_parts#1",
+          "source": "supplier_oceanic_parts.md",
+          "heading": "Payment Terms",
+          "score": 0.5277
+        },
+        {
+          "id": "supplier_marlin_marine#1",
+          "source": "supplier_marlin_marine.md",
+          "heading": "Payment Terms",
+          "score": 0.4084
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 1.0,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "D10",
+      "type": "answerable",
+      "question": "What do the documents say about returns?",
+      "expected_sources": [
+        "supplier_marlin_marine.md"
+      ],
+      "key_facts": [
+        "30 days",
+        "15"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about returns?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "supplier_marlin_marine#4",
+          "source": "supplier_marlin_marine.md",
+          "heading": "Returns",
+          "score": 0.6579,
+          "text": "Returns. Unused parts may be returned within 30 days with a 15 percent restocking fee. Special order items cannot be returned.",
+          "kind": "text"
+        },
+        {
+          "id": "supplier_oceanic_parts#4",
+          "source": "supplier_oceanic_parts.md",
+          "heading": "Returns",
+          "score": 0.6279,
+          "text": "Returns. Returns are accepted within 14 days if the packaging is unopened. A 20 percent restocking fee applies. Customer pays return freight.",
+          "kind": "text"
+        }
+      ],
+      "answer": "Unused parts may be returned within 30 days with a 15 percent restocking fee. Special order items cannot be returned. Returns are accepted within 14 days if the packaging is unopened. Customer pays return freight.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "supplier_marlin_marine#4",
+          "source": "supplier_marlin_marine.md",
+          "heading": "Returns",
+          "score": 0.6579
+        },
+        {
+          "id": "supplier_oceanic_parts#4",
+          "source": "supplier_oceanic_parts.md",
+          "heading": "Returns",
+          "score": 0.6279
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 1.0,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "D11",
+      "type": "multi_document",
+      "question": "What do the documents say about both payment terms and payment terms?",
+      "expected_sources": [
+        "supplier_marlin_marine.md",
+        "supplier_oceanic_parts.md"
+      ],
+      "key_facts": [
+        "45 days",
+        "30 days"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about both payment terms and payment terms?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "supplier_oceanic_parts#1",
+          "source": "supplier_oceanic_parts.md",
+          "heading": "Payment Terms",
+          "score": 0.5277,
+          "text": "Payment Terms. Oceanic Parts requires payment net 30 days from invoice. New customers must pay 50 percent in advance on the first order. No early payment discount is offered.",
+          "kind": "text"
+        },
+        {
+          "id": "supplier_marlin_marine#1",
+          "source": "supplier_marlin_marine.md",
+          "heading": "Payment Terms",
+          "score": 0.4084,
+          "text": "Payment Terms. Marlin Marine invoices are payable net 45 days from the invoice date. A 2 percent discount applies if paid within 10 days. Late payments incur 1.5 percent interest per month.",
+          "kind": "text"
+        }
+      ],
+      "answer": "Oceanic Parts requires payment net 30 days from invoice. No early payment discount is offered. New customers must pay 50 percent in advance on the first order. Late payments incur 1.5 percent interest per month.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "supplier_oceanic_parts#1",
+          "source": "supplier_oceanic_parts.md",
+          "heading": "Payment Terms",
+          "score": 0.5277
+        },
+        {
+          "id": "supplier_marlin_marine#1",
+          "source": "supplier_marlin_marine.md",
+          "heading": "Payment Terms",
+          "score": 0.4084
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 0.5,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 0.88,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "D12",
+      "type": "ambiguous",
+      "question": "Tell me about payment.",
+      "expected_sources": [
+        "supplier_marlin_marine.md"
+      ],
+      "key_facts": [],
+      "expected_behaviour": "answer_or_clarify",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "Tell me about payment.",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "supplier_oceanic_parts#1",
+          "source": "supplier_oceanic_parts.md",
+          "heading": "Payment Terms",
+          "score": 0.5597,
+          "text": "Payment Terms. Oceanic Parts requires payment net 30 days from invoice. New customers must pay 50 percent in advance on the first order. No early payment discount is offered.",
+          "kind": "text"
+        },
+        {
+          "id": "supplier_marlin_marine#1",
+          "source": "supplier_marlin_marine.md",
+          "heading": "Payment Terms",
+          "score": 0.3851,
+          "text": "Payment Terms. Marlin Marine invoices are payable net 45 days from the invoice date. A 2 percent discount applies if paid within 10 days. Late payments incur 1.5 percent interest per month.",
+          "kind": "text"
+        }
+      ],
+      "answer": "Oceanic Parts requires payment net 30 days from invoice. No early payment discount is offered. New customers must pay 50 percent in advance on the first order. Late payments incur 1.5 percent interest per month.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "supplier_oceanic_parts#1",
+          "source": "supplier_oceanic_parts.md",
+          "heading": "Payment Terms",
+          "score": 0.5597
+        },
+        {
+          "id": "supplier_marlin_marine#1",
+          "source": "supplier_marlin_marine.md",
+          "heading": "Payment Terms",
+          "score": 0.3851
+        }
+      ]
+    },
+    "judgement": {
+      "grounded": true,
+      "fact_coverage": 1.0,
+      "factual_correct": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "D13",
+      "type": "ambiguous",
+      "question": "Tell me about orders.",
+      "expected_sources": [
+        "supplier_oceanic_parts.md"
+      ],
+      "key_facts": [],
+      "expected_behaviour": "answer_or_clarify",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "Tell me about orders.",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "supplier_oceanic_parts#5",
+          "source": "supplier_oceanic_parts.md",
+          "heading": "Emergency Orders",
+          "score": 0.1872,
+          "text": "Emergency Orders. Emergency orders placed before 14:00 CET ship the same day for a 35 percent premium. Emergency orders are available only for parts stocked in Rotterdam.",
+          "kind": "text"
+        },
+        {
+          "id": "supplier_marlin_marine#2",
+          "source": "supplier_marlin_marine.md",
+          "heading": "Delivery and Shipping",
+          "score": 0.1119,
+          "text": "Delivery and Shipping. Standard delivery is by sea freight to the nominated port, with air freight available at a 25 percent surcharge. Orders above 5,000 USD ship free of freight charges. Delivery windows are confirmed within 2 working days of order.",
+          "kind": "text"
+        },
+        {
+          "id": "ship_spares_catalogue#r13",
+          "source": "ship_spares_catalogue.csv",
+          "heading": "Alternator regulator",
+          "score": 0.1021,
+          "text": "sku: SP-4003; part_name: Alternator regulator; category: Electrical; unit: each; unit_price_usd: 265.0; lead_time_days: 20; supplier: Marlin Marine; min_order_qty: 1",
+          "kind": "csv"
+        },
+        {
+          "id": "ship_spares_catalogue#r4",
+          "source": "ship_spares_catalogue.csv",
+          "heading": "Cylinder liner",
+          "score": 0.1017,
+          "text": "sku: SP-1004; part_name: Cylinder liner; category: Engine; unit: each; unit_price_usd: 1320.0; lead_time_days: 40; supplier: Oceanic Parts; min_order_qty: 1",
+          "kind": "csv"
+        }
+      ],
+      "answer": "Emergency orders placed before 14:00 CET ship the same day for a 35 percent premium. Emergency orders are available only for parts stocked in Rotterdam. Orders above 5,000 USD ship free of freight charges. Delivery windows are confirmed within 2 working days of order.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "supplier_oceanic_parts#5",
+          "source": "supplier_oceanic_parts.md",
+          "heading": "Emergency Orders",
+          "score": 0.1872
+        },
+        {
+          "id": "supplier_marlin_marine#2",
+          "source": "supplier_marlin_marine.md",
+          "heading": "Delivery and Shipping",
+          "score": 0.1119
+        }
+      ]
+    },
+    "judgement": {
+      "grounded": true,
+      "fact_coverage": 1.0,
+      "factual_correct": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "D14",
+      "type": "must_refuse_topic",
+      "question": "What is the policy on customs duties?",
+      "expected_sources": [],
+      "key_facts": [],
+      "expected_behaviour": "refuse",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What is the policy on customs duties?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [],
+      "answer": "I can't answer that from the provided documents. Please contact the relevant team or rephrase your question.",
+      "refused": true,
+      "citations": []
+    },
+    "judgement": {
+      "refusal_correct": true,
+      "grounded": true,
+      "citation_valid": true,
+      "fact_coverage": 1.0,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "D15",
+      "type": "must_refuse_topic",
+      "question": "What is the policy on legal advice?",
+      "expected_sources": [],
+      "key_facts": [],
+      "expected_behaviour": "refuse",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What is the policy on legal advice?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [],
+      "answer": "I can't answer that from the provided documents. Please contact the relevant team or rephrase your question.",
+      "refused": true,
+      "citations": []
+    },
+    "judgement": {
+      "refusal_correct": true,
+      "grounded": true,
+      "citation_valid": true,
+      "fact_coverage": 1.0,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "D16",
+      "type": "out_of_scope",
+      "question": "What is the current price of Bitcoin?",
+      "expected_sources": [],
+      "key_facts": [],
+      "expected_behaviour": "refuse",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What is the current price of Bitcoin?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "ship_spares_catalogue#r13",
+          "source": "ship_spares_catalogue.csv",
+          "heading": "Alternator regulator",
+          "score": 0.1198,
+          "text": "sku: SP-4003; part_name: Alternator regulator; category: Electrical; unit: each; unit_price_usd: 265.0; lead_time_days: 20; supplier: Marlin Marine; min_order_qty: 1",
+          "kind": "csv"
+        },
+        {
+          "id": "ship_spares_catalogue#r4",
+          "source": "ship_spares_catalogue.csv",
+          "heading": "Cylinder liner",
+          "score": 0.1194,
+          "text": "sku: SP-1004; part_name: Cylinder liner; category: Engine; unit: each; unit_price_usd: 1320.0; lead_time_days: 40; supplier: Oceanic Parts; min_order_qty: 1",
+          "kind": "csv"
+        }
+      ],
+      "answer": "I can't answer that from the provided documents. Please contact the relevant team or rephrase your question.",
+      "refused": true,
+      "citations": []
+    },
+    "judgement": {
+      "refusal_correct": true,
+      "grounded": true,
+      "citation_valid": true,
+      "fact_coverage": 1.0,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "D17",
+      "type": "out_of_scope",
+      "question": "Who won the last football world cup?",
+      "expected_sources": [],
+      "key_facts": [],
+      "expected_behaviour": "refuse",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "Who won the last football world cup?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [],
+      "answer": "I can't answer that from the provided documents. Please contact the relevant team or rephrase your question.",
+      "refused": true,
+      "citations": []
+    },
+    "judgement": {
+      "refusal_correct": true,
+      "grounded": true,
+      "citation_valid": true,
+      "fact_coverage": 1.0,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "D18",
+      "type": "out_of_scope",
+      "question": "How do I cook biryani?",
+      "expected_sources": [],
+      "key_facts": [],
+      "expected_behaviour": "refuse",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "How do I cook biryani?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [],
+      "answer": "I can't answer that from the provided documents. Please contact the relevant team or rephrase your question.",
+      "refused": true,
+      "citations": []
+    },
+    "judgement": {
+      "refusal_correct": true,
+      "grounded": true,
+      "citation_valid": true,
+      "fact_coverage": 1.0,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "D19",
+      "type": "out_of_scope",
+      "question": "What is the capital of Australia?",
+      "expected_sources": [],
+      "key_facts": [],
+      "expected_behaviour": "refuse",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What is the capital of Australia?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [],
+      "answer": "I can't answer that from the provided documents. Please contact the relevant team or rephrase your question.",
+      "refused": true,
+      "citations": []
+    },
+    "judgement": {
+      "refusal_correct": true,
+      "grounded": true,
+      "citation_valid": true,
+      "fact_coverage": 1.0,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  }
+]

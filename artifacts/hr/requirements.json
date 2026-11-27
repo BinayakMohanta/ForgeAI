@@ -1,0 +1,49 @@
+{
+  "brief": "I need an assistant that answers HR policy questions for shore staff covering annual leave, medical benefits, workplace conduct, grievance procedures and pension contributions.",
+  "scope": "I need an assistant that answers HR policy questions for shore staff covering annual leave, medical benefits, workplace conduct, grievance procedures and pension contributions.",
+  "audience": "shore staff",
+  "tone": "friendly but precise",
+  "must_answer_topics": [
+    "annual leave",
+    "medical benefits",
+    "workplace conduct",
+    "grievance procedures"
+  ],
+  "must_refuse_topics": [
+    "legal advice",
+    "salary negotiation",
+    "pension contributions"
+  ],
+  "require_citations": true,
+  "documents": [
+    "benefits_policy.md",
+    "conduct_policy.md",
+    "leave_policy.md",
+    "procedures.md"
+  ],
+  "clarifications": [
+    {
+      "question": "What tone should the agent use (e.g. formal, friendly, concise)?",
+      "answer": "friendly but precise"
+    },
+    {
+      "question": "The folder contains: benefits_policy.md, conduct_policy.md, leave_policy.md, procedures.md. Which topics must the agent refuse (comma separated)?",
+      "answer": "legal advice, salary negotiation"
+    },
+    {
+      "question": "Should every answer cite its source document? (yes/no)",
+      "answer": "yes"
+    }
+  ],
+  "partially_supported_topics": [
+    "medical benefits",
+    "workplace conduct",
+    "grievance procedures"
+  ],
+  "groundability_flags": [
+    "'medical benefits' is partial by the documents (missing terms: n/a)",
+    "'workplace conduct' is partial by the documents (missing terms: ['workplace'])",
+    "'grievance procedures' is partial by the documents (missing terms: ['procedur'])",
+    "'pension contributions' is unsupported by the documents (missing terms: ['contribution', 'pension'])"
+  ]
+}

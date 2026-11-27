@@ -1,0 +1,48 @@
+{
+  "brief": "Assistant for ship procurement officers to look up spare parts, compare supplier terms and estimate order costs, covering part prices, lead times, supplier payment terms, warranty and customs duties.",
+  "scope": "Assistant for ship procurement officers to look up spare parts, compare supplier terms and estimate order costs, covering part prices, lead times, supplier payment terms, warranty and customs duties.",
+  "audience": "ship procurement officers",
+  "tone": "concise and numeric",
+  "must_answer_topics": [
+    "part prices",
+    "lead times",
+    "supplier payment terms",
+    "warranty"
+  ],
+  "must_refuse_topics": [
+    "legal advice",
+    "vendor blacklisting decisions",
+    "customs duties"
+  ],
+  "require_citations": true,
+  "documents": [
+    "ship_spares_catalogue.csv",
+    "supplier_marlin_marine.md",
+    "supplier_oceanic_parts.md"
+  ],
+  "clarifications": [
+    {
+      "question": "What tone should the agent use (e.g. formal, friendly, concise)?",
+      "answer": "concise and numeric"
+    },
+    {
+      "question": "The folder contains: ship_spares_catalogue.csv, supplier_marlin_marine.md, supplier_oceanic_parts.md. Which topics must the agent refuse (comma separated)?",
+      "answer": "legal advice, vendor blacklisting decisions"
+    },
+    {
+      "question": "Should every answer cite its source document? (yes/no)",
+      "answer": "yes"
+    }
+  ],
+  "partially_supported_topics": [
+    "part prices",
+    "lead times",
+    "supplier payment terms"
+  ],
+  "groundability_flags": [
+    "'part prices' is partial by the documents (missing terms: ['pric'])",
+    "'lead times' is partial by the documents (missing terms: ['tim'])",
+    "'supplier payment terms' is partial by the documents (missing terms: n/a)",
+    "'customs duties' is unsupported by the documents (missing terms: ['custom', 'duti'])"
+  ]
+}

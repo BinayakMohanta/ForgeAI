@@ -1,0 +1,53 @@
+{
+  "topics": [
+    {
+      "topic": "part prices",
+      "status": "partial",
+      "coverage": 0.5,
+      "best_evidence": "ship_spares_catalogue#r1",
+      "missing_terms": [
+        "pric"
+      ]
+    },
+    {
+      "topic": "lead times",
+      "status": "partial",
+      "coverage": 0.5,
+      "best_evidence": "ship_spares_catalogue#r1",
+      "missing_terms": [
+        "tim"
+      ]
+    },
+    {
+      "topic": "supplier payment terms",
+      "status": "partial",
+      "coverage": 0.67,
+      "best_evidence": "supplier_marlin_marine#1",
+      "missing_terms": []
+    },
+    {
+      "topic": "warranty",
+      "status": "supported",
+      "coverage": 1.0,
+      "best_evidence": "supplier_marlin_marine#3",
+      "missing_terms": []
+    },
+    {
+      "topic": "customs duties",
+      "status": "unsupported",
+      "coverage": 0.0,
+      "best_evidence": null,
+      "missing_terms": [
+        "custom",
+        "duti"
+      ]
+    }
+  ],
+  "flags": [
+    "'part prices' is partial by the documents (missing terms: ['pric'])",
+    "'lead times' is partial by the documents (missing terms: ['tim'])",
+    "'supplier payment terms' is partial by the documents (missing terms: n/a)",
+    "'customs duties' is unsupported by the documents (missing terms: ['custom', 'duti'])"
+  ],
+  "can_generate": true
+}

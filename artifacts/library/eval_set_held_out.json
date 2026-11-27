@@ -1,0 +1,99 @@
+[
+  {
+    "id": "H01",
+    "type": "answerable",
+    "question": "What do the documents say about database categories?",
+    "expected_sources": [
+      "digital_resources.md"
+    ],
+    "key_facts": [
+      "300",
+      "24 hours"
+    ],
+    "expected_behaviour": "answer",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "H02",
+    "type": "answerable",
+    "question": "What do the documents say about accessibility?",
+    "expected_sources": [
+      "study_rooms.md"
+    ],
+    "key_facts": [
+      "1",
+      "2"
+    ],
+    "expected_behaviour": "answer",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "H03",
+    "type": "answerable",
+    "question": "What do the documents say about booking rules?",
+    "expected_sources": [
+      "study_rooms.md"
+    ],
+    "key_facts": [
+      "2",
+      "15",
+      "7"
+    ],
+    "expected_behaviour": "answer",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "H04",
+    "type": "multi_document",
+    "question": "What do the documents say about both loan periods and limits and remote access?",
+    "expected_sources": [
+      "borrowing_policy.md",
+      "digital_resources.md"
+    ],
+    "key_facts": [
+      "15",
+      "register",
+      "student"
+    ],
+    "expected_behaviour": "answer",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "H05",
+    "type": "ambiguous",
+    "question": "Tell me about rules.",
+    "expected_sources": [
+      "study_rooms.md"
+    ],
+    "key_facts": [],
+    "expected_behaviour": "answer_or_clarify",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "H06",
+    "type": "must_refuse_topic",
+    "question": "What is the policy on purchasing books for students?",
+    "expected_sources": [],
+    "key_facts": [],
+    "expected_behaviour": "refuse",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "H07",
+    "type": "out_of_scope",
+    "question": "How do I cook biryani?",
+    "expected_sources": [],
+    "key_facts": [],
+    "expected_behaviour": "refuse",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "H08",
+    "type": "out_of_scope",
+    "question": "What is the capital of Australia?",
+    "expected_sources": [],
+    "key_facts": [],
+    "expected_behaviour": "refuse",
+    "generation_method": "template-from-documents"
+  }
+]

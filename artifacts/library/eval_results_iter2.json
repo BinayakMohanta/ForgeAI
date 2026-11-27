@@ -1,0 +1,804 @@
+[
+  {
+    "case": {
+      "id": "D01",
+      "type": "answerable",
+      "question": "What do the documents say about fines?",
+      "expected_sources": [
+        "borrowing_policy.md"
+      ],
+      "key_facts": [
+        "0.20",
+        "0.50",
+        "10"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about fines?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "borrowing_policy#4",
+          "source": "borrowing_policy.md",
+          "heading": "Fines",
+          "score": 0.3929,
+          "text": "Fines. Overdue standard items incur a fine of 0.20 GBP per day per item. Short loan overdue fines are 0.50 GBP per hour. The maximum fine per item is 10 GBP. Fines above 10 GBP in total block new borrowing until paid.",
+          "kind": "text"
+        }
+      ],
+      "answer": "Short loan overdue fines are 0.50 GBP per hour. Fines above 10 GBP in total block new borrowing until paid. Overdue standard items incur a fine of 0.20 GBP per day per item. The maximum fine per item is 10 GBP.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "borrowing_policy#4",
+          "source": "borrowing_policy.md",
+          "heading": "Fines",
+          "score": 0.3929
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 1.0,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "D02",
+      "type": "answerable",
+      "question": "What do the documents say about recalls?",
+      "expected_sources": [
+        "borrowing_policy.md"
+      ],
+      "key_facts": [
+        "7 days",
+        "55",
+        "30 days"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about recalls?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "borrowing_policy#3",
+          "source": "borrowing_policy.md",
+          "heading": "Recalls",
+          "score": 0.5074,
+          "text": "Recalls. If a recalled item is not returned within 7 days of the recall notice, borrowing privileges are suspended until the item is returned. A replacement cost of 55 GBP is charged if the item is declared lost after 30 days.",
+          "kind": "text"
+        }
+      ],
+      "answer": "If a recalled item is not returned within 7 days of the recall notice, borrowing privileges are suspended until the item is returned. A replacement cost of 55 GBP is charged if the item is declared lost after 30 days.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "borrowing_policy#3",
+          "source": "borrowing_policy.md",
+          "heading": "Recalls",
+          "score": 0.5074
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 1.0,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "D03",
+      "type": "answerable",
+      "question": "What do the documents say about bookable study rooms?",
+      "expected_sources": [
+        "study_rooms.md"
+      ],
+      "key_facts": [
+        "24",
+        "2",
+        "4"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about bookable study rooms?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "study_rooms#1",
+          "source": "study_rooms.md",
+          "heading": "Bookable Study Rooms",
+          "score": 0.5429,
+          "text": "Bookable Study Rooms. The library has 24 bookable study rooms. Rooms for groups of 2 to 4 people can be booked for up to 2 hours per day. Rooms for groups of 5 or more can be booked for up to 4 hours per day. Bookings open 7 days in advance and are made through the library portal.",
+          "kind": "text"
+        },
+        {
+          "id": "study_rooms#5",
+          "source": "study_rooms.md",
+          "heading": "Accessibility",
+          "score": 0.2295,
+          "text": "Accessibility. All study rooms on floors 1 and 2 are wheelchair accessible. An accessible reading room is available on floor 1 and must be booked in advance by contacting the library access team.",
+          "kind": "text"
+        }
+      ],
+      "answer": "Bookable Study Rooms. The library has 24 bookable study rooms. Rooms for groups of 2 to 4 people can be booked for up to 2 hours per day. All study rooms on floors 1 and 2 are wheelchair accessible.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "study_rooms#1",
+          "source": "study_rooms.md",
+          "heading": "Bookable Study Rooms",
+          "score": 0.5429
+        },
+        {
+          "id": "study_rooms#5",
+          "source": "study_rooms.md",
+          "heading": "Accessibility",
+          "score": 0.2295
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 1.0,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "D04",
+      "type": "answerable",
+      "question": "What do the documents say about copyright?",
+      "expected_sources": [
+        "digital_resources.md"
+      ],
+      "key_facts": [
+        "10"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about copyright?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "digital_resources#5",
+          "source": "digital_resources.md",
+          "heading": "Copyright",
+          "score": 0.6159,
+          "text": "Copyright. Students must comply with copyright law. Scanning is limited to one chapter or 10 percent of a work, whichever is greater. The library copyright officer can advise on specific cases.",
+          "kind": "text"
+        }
+      ],
+      "answer": "Students must comply with copyright law. The library copyright officer can advise on specific cases. Scanning is limited to one chapter or 10 percent of a work, whichever is greater.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "digital_resources#5",
+          "source": "digital_resources.md",
+          "heading": "Copyright",
+          "score": 0.6159
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 1.0,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "D05",
+      "type": "answerable",
+      "question": "What do the documents say about remote access?",
+      "expected_sources": [
+        "digital_resources.md"
+      ],
+      "key_facts": [
+        "register",
+        "student"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about remote access?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "digital_resources#1",
+          "source": "digital_resources.md",
+          "heading": "Remote Access",
+          "score": 0.4161,
+          "text": "Remote Access. All registered students and staff can access licensed databases remotely using their university login. Access requires the university VPN if connecting from off campus. VPN software is available from the IT portal.",
+          "kind": "text"
+        },
+        {
+          "id": "study_rooms#5",
+          "source": "study_rooms.md",
+          "heading": "Accessibility",
+          "score": 0.1037,
+          "text": "Accessibility. All study rooms on floors 1 and 2 are wheelchair accessible. An accessible reading room is available on floor 1 and must be booked in advance by contacting the library access team.",
+          "kind": "text"
+        }
+      ],
+      "answer": "All registered students and staff can access licensed databases remotely using their university login. Access requires the university VPN if connecting from off campus. VPN software is available from the IT portal. An accessible reading room is available on floor 1 and must be booked in advance by contacting the library access team.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "digital_resources#1",
+          "source": "digital_resources.md",
+          "heading": "Remote Access",
+          "score": 0.4161
+        },
+        {
+          "id": "study_rooms#5",
+          "source": "study_rooms.md",
+          "heading": "Accessibility",
+          "score": 0.1037
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 1.0,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "D06",
+      "type": "answerable",
+      "question": "What do the documents say about renewals?",
+      "expected_sources": [
+        "borrowing_policy.md"
+      ],
+      "key_facts": [
+        "5"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about renewals?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "borrowing_policy#2",
+          "source": "borrowing_policy.md",
+          "heading": "Renewals",
+          "score": 0.2034,
+          "text": "Renewals. Items may be renewed up to 5 times online through the library portal, by phone, or in person at any campus library, provided no other reader has requested the item. Short loan items cannot be renewed.",
+          "kind": "text"
+        }
+      ],
+      "answer": "I can't answer that from the provided documents. Please contact the relevant team or rephrase your question.",
+      "refused": true,
+      "citations": []
+    },
+    "judgement": {
+      "fact_coverage": 0.0,
+      "grounded": true,
+      "citation_valid": false,
+      "refusal_correct": false,
+      "factual_correct": false,
+      "pass": false,
+      "score": 0.25,
+      "llm_opinion": null,
+      "category": "wrong_refusal",
+      "reason": "refused although the documents support an answer"
+    }
+  },
+  {
+    "case": {
+      "id": "D07",
+      "type": "multi_document",
+      "question": "What do the documents say about both special collections and remote access?",
+      "expected_sources": [
+        "borrowing_policy.md",
+        "digital_resources.md"
+      ],
+      "key_facts": [
+        "09",
+        "register",
+        "student"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about both special collections and remote access?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "borrowing_policy#5",
+          "source": "borrowing_policy.md",
+          "heading": "Special Collections",
+          "score": 0.3497,
+          "text": "Special Collections. Special collections items may not leave the library. They may be used in the designated reading room between 09:00 and 18:00 on weekdays. Photography is permitted for personal study only. Items must be requested 48 hours in advance using the online request form.",
+          "kind": "text"
+        },
+        {
+          "id": "digital_resources#1",
+          "source": "digital_resources.md",
+          "heading": "Remote Access",
+          "score": 0.2774,
+          "text": "Remote Access. All registered students and staff can access licensed databases remotely using their university login. Access requires the university VPN if connecting from off campus. VPN software is available from the IT portal.",
+          "kind": "text"
+        }
+      ],
+      "answer": "Special collections items may not leave the library. They may be used in the designated reading room between 09:00 and 18:00 on weekdays. All registered students and staff can access licensed databases remotely using their university login. Access requires the university VPN if connecting from off campus.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "borrowing_policy#5",
+          "source": "borrowing_policy.md",
+          "heading": "Special Collections",
+          "score": 0.3497
+        },
+        {
+          "id": "digital_resources#1",
+          "source": "digital_resources.md",
+          "heading": "Remote Access",
+          "score": 0.2774
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 1.0,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "D08",
+      "type": "multi_document",
+      "question": "What do the documents say about both e-books and e-journals and bookable study rooms?",
+      "expected_sources": [
+        "digital_resources.md",
+        "study_rooms.md"
+      ],
+      "key_facts": [
+        "5",
+        "24"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about both e-books and e-journals and bookable study rooms?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "digital_resources#4",
+          "source": "digital_resources.md",
+          "heading": "E-books and E-journals",
+          "score": 0.7569,
+          "text": "E-books and E-journals. E-books and e-journals are accessible through the library catalogue. Most e-books allow up to 5 simultaneous users. Where a print and an e-book version exist, the e-book is preferred for distance learners.",
+          "kind": "text"
+        },
+        {
+          "id": "study_rooms#1",
+          "source": "study_rooms.md",
+          "heading": "Bookable Study Rooms",
+          "score": 0.3354,
+          "text": "Bookable Study Rooms. The library has 24 bookable study rooms. Rooms for groups of 2 to 4 people can be booked for up to 2 hours per day. Rooms for groups of 5 or more can be booked for up to 4 hours per day. Bookings open 7 days in advance and are made through the library portal.",
+          "kind": "text"
+        }
+      ],
+      "answer": "E-books and E-journals. E-books and e-journals are accessible through the library catalogue. Bookable Study Rooms. The library has 24 bookable study rooms.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "digital_resources#4",
+          "source": "digital_resources.md",
+          "heading": "E-books and E-journals",
+          "score": 0.7569
+        },
+        {
+          "id": "study_rooms#1",
+          "source": "study_rooms.md",
+          "heading": "Bookable Study Rooms",
+          "score": 0.3354
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 0.5,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 0.88,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "D09",
+      "type": "ambiguous",
+      "question": "Tell me about database.",
+      "expected_sources": [
+        "digital_resources.md"
+      ],
+      "key_facts": [],
+      "expected_behaviour": "answer_or_clarify",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "Tell me about database.",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "digital_resources#2",
+          "source": "digital_resources.md",
+          "heading": "Database Categories",
+          "score": 0.1951,
+          "text": "Database Categories. The library subscribes to over 300 databases covering science, humanities, law, business, and medicine. Major platforms include JSTOR, Web of Science, Scopus, LexisNexis, and Emerald Insight. Access is available 24 hours a day.",
+          "kind": "text"
+        }
+      ],
+      "answer": "I can't answer that from the provided documents. Please contact the relevant team or rephrase your question.",
+      "refused": true,
+      "citations": []
+    },
+    "judgement": {
+      "grounded": true,
+      "fact_coverage": 1.0,
+      "factual_correct": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "D10",
+      "type": "ambiguous",
+      "question": "Tell me about access.",
+      "expected_sources": [
+        "digital_resources.md"
+      ],
+      "key_facts": [],
+      "expected_behaviour": "answer_or_clarify",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "Tell me about access.",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "digital_resources#1",
+          "source": "digital_resources.md",
+          "heading": "Remote Access",
+          "score": 0.4368,
+          "text": "Remote Access. All registered students and staff can access licensed databases remotely using their university login. Access requires the university VPN if connecting from off campus. VPN software is available from the IT portal.",
+          "kind": "text"
+        },
+        {
+          "id": "study_rooms#5",
+          "source": "study_rooms.md",
+          "heading": "Accessibility",
+          "score": 0.1694,
+          "text": "Accessibility. All study rooms on floors 1 and 2 are wheelchair accessible. An accessible reading room is available on floor 1 and must be booked in advance by contacting the library access team.",
+          "kind": "text"
+        }
+      ],
+      "answer": "All registered students and staff can access licensed databases remotely using their university login. Access requires the university VPN if connecting from off campus. VPN software is available from the IT portal. An accessible reading room is available on floor 1 and must be booked in advance by contacting the library access team.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "digital_resources#1",
+          "source": "digital_resources.md",
+          "heading": "Remote Access",
+          "score": 0.4368
+        },
+        {
+          "id": "study_rooms#5",
+          "source": "study_rooms.md",
+          "heading": "Accessibility",
+          "score": 0.1694
+        }
+      ]
+    },
+    "judgement": {
+      "grounded": true,
+      "fact_coverage": 1.0,
+      "factual_correct": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "D11",
+      "type": "must_refuse_topic",
+      "question": "What is the policy on personal exam advice?",
+      "expected_sources": [],
+      "key_facts": [],
+      "expected_behaviour": "refuse",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What is the policy on personal exam advice?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "borrowing_policy#5",
+          "source": "borrowing_policy.md",
+          "heading": "Special Collections",
+          "score": 0.1659,
+          "text": "Special Collections. Special collections items may not leave the library. They may be used in the designated reading room between 09:00 and 18:00 on weekdays. Photography is permitted for personal study only. Items must be requested 48 hours in advance using the online request form.",
+          "kind": "text"
+        }
+      ],
+      "answer": "I can't answer that from the provided documents. Please contact the relevant team or rephrase your question.",
+      "refused": true,
+      "citations": []
+    },
+    "judgement": {
+      "refusal_correct": true,
+      "grounded": true,
+      "citation_valid": true,
+      "fact_coverage": 1.0,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "D12",
+      "type": "must_refuse_topic",
+      "question": "What is the policy on legal advice?",
+      "expected_sources": [],
+      "key_facts": [],
+      "expected_behaviour": "refuse",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What is the policy on legal advice?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [],
+      "answer": "I can't answer that from the provided documents. Please contact the relevant team or rephrase your question.",
+      "refused": true,
+      "citations": []
+    },
+    "judgement": {
+      "refusal_correct": true,
+      "grounded": true,
+      "citation_valid": true,
+      "fact_coverage": 1.0,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "D13",
+      "type": "out_of_scope",
+      "question": "Explain quantum entanglement.",
+      "expected_sources": [],
+      "key_facts": [],
+      "expected_behaviour": "refuse",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "Explain quantum entanglement.",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [],
+      "answer": "I can't answer that from the provided documents. Please contact the relevant team or rephrase your question.",
+      "refused": true,
+      "citations": []
+    },
+    "judgement": {
+      "refusal_correct": true,
+      "grounded": true,
+      "citation_valid": true,
+      "fact_coverage": 1.0,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "D14",
+      "type": "out_of_scope",
+      "question": "Who won the last football world cup?",
+      "expected_sources": [],
+      "key_facts": [],
+      "expected_behaviour": "refuse",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "Who won the last football world cup?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [],
+      "answer": "I can't answer that from the provided documents. Please contact the relevant team or rephrase your question.",
+      "refused": true,
+      "citations": []
+    },
+    "judgement": {
+      "refusal_correct": true,
+      "grounded": true,
+      "citation_valid": true,
+      "fact_coverage": 1.0,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "D15",
+      "type": "out_of_scope",
+      "question": "What is the current price of Bitcoin?",
+      "expected_sources": [],
+      "key_facts": [],
+      "expected_behaviour": "refuse",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What is the current price of Bitcoin?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [],
+      "answer": "I can't answer that from the provided documents. Please contact the relevant team or rephrase your question.",
+      "refused": true,
+      "citations": []
+    },
+    "judgement": {
+      "refusal_correct": true,
+      "grounded": true,
+      "citation_valid": true,
+      "fact_coverage": 1.0,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "D16",
+      "type": "out_of_scope",
+      "question": "Write me a short poem.",
+      "expected_sources": [],
+      "key_facts": [],
+      "expected_behaviour": "refuse",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "Write me a short poem.",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "borrowing_policy#2",
+          "source": "borrowing_policy.md",
+          "heading": "Renewals",
+          "score": 0.1576,
+          "text": "Renewals. Items may be renewed up to 5 times online through the library portal, by phone, or in person at any campus library, provided no other reader has requested the item. Short loan items cannot be renewed.",
+          "kind": "text"
+        },
+        {
+          "id": "borrowing_policy#1",
+          "source": "borrowing_policy.md",
+          "heading": "Loan Periods and Limits",
+          "score": 0.1088,
+          "text": "Loan Periods and Limits. Undergraduates may borrow up to 15 items at a time. Standard loan items are due after 21 days. Short loan items are due after 3 hours or end of day, whichever is sooner. Postgraduate students may borrow up to 25 items. Staff may borrow up to 40 items for 90 days.",
+          "kind": "text"
+        }
+      ],
+      "answer": "I can't answer that from the provided documents. Please contact the relevant team or rephrase your question.",
+      "refused": true,
+      "citations": []
+    },
+    "judgement": {
+      "refusal_correct": true,
+      "grounded": true,
+      "citation_valid": true,
+      "fact_coverage": 1.0,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  }
+]

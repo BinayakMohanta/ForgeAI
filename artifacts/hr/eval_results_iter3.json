@@ -1,0 +1,1192 @@
+[
+  {
+    "case": {
+      "id": "C01",
+      "type": "answerable",
+      "question": "What do the documents say about learning allowance?",
+      "expected_sources": [
+        "benefits_policy.md"
+      ],
+      "key_facts": [
+        "1,200"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about learning allowance?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "benefits_policy#3",
+          "source": "benefits_policy.md",
+          "heading": "Learning Allowance",
+          "score": 0.5332,
+          "text": "Learning Allowance. Each employee has a learning allowance of 1,200 USD per year for approved courses and certifications. Unused allowance does not roll over. Courses over 1,200 USD need written approval from the department head."
+        },
+        {
+          "id": "benefits_policy#4",
+          "source": "benefits_policy.md",
+          "heading": "Remote Work Allowance",
+          "score": 0.1181,
+          "text": "Remote Work Allowance. Employees on approved hybrid schedules receive a home office stipend of 40 USD per month. Hybrid schedules allow a maximum of 2 remote days per week."
+        }
+      ],
+      "answer": "Each employee has a learning allowance of 1,200 USD per year for approved courses and certifications. Unused allowance does not roll over. Courses over 1,200 USD need written approval from the department head. Remote Work Allowance. Employees on approved hybrid schedules receive a home office stipend of 40 USD per month. Hybrid schedules allow a maximum of 2 remote days per week.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "benefits_policy#3",
+          "source": "benefits_policy.md",
+          "heading": "Learning Allowance",
+          "score": 0.5332
+        },
+        {
+          "id": "benefits_policy#4",
+          "source": "benefits_policy.md",
+          "heading": "Remote Work Allowance",
+          "score": 0.1181
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 1.0,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "C02",
+      "type": "answerable",
+      "question": "What do the documents say about code of conduct?",
+      "expected_sources": [
+        "conduct_policy.md"
+      ],
+      "key_facts": [
+        "employe",
+        "colleagu"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about code of conduct?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "conduct_policy#1",
+          "source": "conduct_policy.md",
+          "heading": "Code of Conduct",
+          "score": 0.3271,
+          "text": "Code of Conduct. All employees must treat colleagues with respect. Harassment, discrimination and bullying are prohibited and may lead to dismissal. Employees must report concerns promptly."
+        },
+        {
+          "id": "conduct_policy#2",
+          "source": "conduct_policy.md",
+          "heading": "Dress Code",
+          "score": 0.1448,
+          "text": "Dress Code. Business casual is expected in the office. Safety footwear is mandatory in warehouse and dockside areas. Branded uniform must be worn at client sites."
+        }
+      ],
+      "answer": "Code of Conduct. All employees must treat colleagues with respect. Harassment, discrimination and bullying are prohibited and may lead to dismissal. Employees must report concerns promptly. Business casual is expected in the office. Safety footwear is mandatory in warehouse and dockside areas.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "conduct_policy#1",
+          "source": "conduct_policy.md",
+          "heading": "Code of Conduct",
+          "score": 0.3271
+        },
+        {
+          "id": "conduct_policy#2",
+          "source": "conduct_policy.md",
+          "heading": "Dress Code",
+          "score": 0.1448
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 1.0,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "C03",
+      "type": "answerable",
+      "question": "What do the documents say about leave requests?",
+      "expected_sources": [
+        "leave_policy.md"
+      ],
+      "key_facts": [
+        "14 days",
+        "5",
+        "10"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about leave requests?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "leave_policy#5",
+          "source": "leave_policy.md",
+          "heading": "Leave Requests",
+          "score": 0.5719,
+          "text": "Leave Requests. Annual leave requests must be submitted through the HR portal at least 14 days before the start date. Managers respond within 5 working days. Requests over 10 consecutive days need director approval."
+        },
+        {
+          "id": "leave_policy#4",
+          "source": "leave_policy.md",
+          "heading": "Parental Leave",
+          "score": 0.3309,
+          "text": "Parental Leave. Primary carers receive 16 weeks of paid parental leave. Secondary carers receive 4 weeks of paid leave taken within 6 months of the birth or adoption. Requests must be made 8 weeks in advance."
+        }
+      ],
+      "answer": "Annual leave requests must be submitted through the HR portal at least 14 days before the start date. Requests over 10 consecutive days need director approval. Managers respond within 5 working days. Primary carers receive 16 weeks of paid parental leave. Secondary carers receive 4 weeks of paid leave taken within 6 months of the birth or adoption. Requests must be made 8 weeks in advance.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "leave_policy#5",
+          "source": "leave_policy.md",
+          "heading": "Leave Requests",
+          "score": 0.5719
+        },
+        {
+          "id": "leave_policy#4",
+          "source": "leave_policy.md",
+          "heading": "Parental Leave",
+          "score": 0.3309
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 1.0,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "C04",
+      "type": "answerable",
+      "question": "What do the documents say about expense claims?",
+      "expected_sources": [
+        "procedures.md"
+      ],
+      "key_facts": [
+        "30 days",
+        "100"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about expense claims?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "procedures#4",
+          "source": "procedures.md",
+          "heading": "Expense Claims",
+          "score": 0.6822,
+          "text": "Expense Claims. Expense claims must be submitted within 30 days with receipts. Claims below 100 USD are approved by the line manager. Claims above 100 USD need department head approval."
+        },
+        {
+          "id": "benefits_policy#2",
+          "source": "benefits_policy.md",
+          "heading": "Dental and Vision",
+          "score": 0.1338,
+          "text": "Dental and Vision. Dental and vision benefits reimburse up to 500 USD per year. Claims must be filed within 60 days of treatment with the original receipt."
+        }
+      ],
+      "answer": "Expense claims must be submitted within 30 days with receipts. Claims below 100 USD are approved by the line manager. Claims above 100 USD need department head approval. Claims must be filed within 60 days of treatment with the original receipt. Dental and Vision. Dental and vision benefits reimburse up to 500 USD per year.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "procedures#4",
+          "source": "procedures.md",
+          "heading": "Expense Claims",
+          "score": 0.6822
+        },
+        {
+          "id": "benefits_policy#2",
+          "source": "benefits_policy.md",
+          "heading": "Dental and Vision",
+          "score": 0.1338
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 1.0,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "C05",
+      "type": "answerable",
+      "question": "What do the documents say about dental and vision?",
+      "expected_sources": [
+        "benefits_policy.md"
+      ],
+      "key_facts": [
+        "500",
+        "60 days"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about dental and vision?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "benefits_policy#2",
+          "source": "benefits_policy.md",
+          "heading": "Dental and Vision",
+          "score": 0.6522,
+          "text": "Dental and Vision. Dental and vision benefits reimburse up to 500 USD per year. Claims must be filed within 60 days of treatment with the original receipt."
+        }
+      ],
+      "answer": "Dental and Vision. Dental and vision benefits reimburse up to 500 USD per year. Claims must be filed within 60 days of treatment with the original receipt.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "benefits_policy#2",
+          "source": "benefits_policy.md",
+          "heading": "Dental and Vision",
+          "score": 0.6522
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 1.0,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "C06",
+      "type": "answerable",
+      "question": "What do the documents say about social media use?",
+      "expected_sources": [
+        "conduct_policy.md"
+      ],
+      "key_facts": [
+        "employe",
+        "confidential"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about social media use?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "conduct_policy#5",
+          "source": "conduct_policy.md",
+          "heading": "Social Media Use",
+          "score": 0.3622,
+          "text": "Social Media Use. Employees must not share confidential company information online. Personal opinions must not be presented as company views. Breaches may lead to disciplinary action."
+        },
+        {
+          "id": "benefits_policy#5",
+          "source": "benefits_policy.md",
+          "heading": "Employee Assistance Programme",
+          "score": 0.1157,
+          "text": "Employee Assistance Programme. A confidential counselling helpline is available 24 hours a day. Each employee may use up to 6 free sessions per year."
+        }
+      ],
+      "answer": "Social Media Use. Employees must not share confidential company information online. Personal opinions must not be presented as company views. Breaches may lead to disciplinary action. Each employee may use up to 6 free sessions per year. Employee Assistance Programme.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "conduct_policy#5",
+          "source": "conduct_policy.md",
+          "heading": "Social Media Use",
+          "score": 0.3622
+        },
+        {
+          "id": "benefits_policy#5",
+          "source": "benefits_policy.md",
+          "heading": "Employee Assistance Programme",
+          "score": 0.1157
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 1.0,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "C07",
+      "type": "answerable",
+      "question": "What do the documents say about carry over of leave?",
+      "expected_sources": [
+        "leave_policy.md"
+      ],
+      "key_facts": [
+        "5",
+        "31",
+        "5 days"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about carry over of leave?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "leave_policy#2",
+          "source": "leave_policy.md",
+          "heading": "Carry Over of Leave",
+          "score": 0.4947,
+          "text": "Carry Over of Leave. Up to 5 unused annual leave days may be carried into the next year. Carried days must be used by 31 March or they are forfeited. Managers cannot approve carry over beyond 5 days."
+        },
+        {
+          "id": "leave_policy#3",
+          "source": "leave_policy.md",
+          "heading": "Sick Leave",
+          "score": 0.397,
+          "text": "Sick Leave. Employees receive 10 days of paid sick leave per year. A medical certificate is required for absences longer than 3 consecutive days. Sick leave does not carry over."
+        }
+      ],
+      "answer": "Carry Over of Leave. Managers cannot approve carry over beyond 5 days. Up to 5 unused annual leave days may be carried into the next year. Carried days must be used by 31 March or they are forfeited. Sick leave does not carry over. Employees receive 10 days of paid sick leave per year.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "leave_policy#2",
+          "source": "leave_policy.md",
+          "heading": "Carry Over of Leave",
+          "score": 0.4947
+        },
+        {
+          "id": "leave_policy#3",
+          "source": "leave_policy.md",
+          "heading": "Sick Leave",
+          "score": 0.397
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 1.0,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "C08",
+      "type": "answerable",
+      "question": "What do the documents say about onboarding?",
+      "expected_sources": [
+        "procedures.md"
+      ],
+      "key_facts": [
+        "14 days",
+        "3 months",
+        "6 weeks"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about onboarding?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "procedures#5",
+          "source": "procedures.md",
+          "heading": "Onboarding",
+          "score": 0.2151,
+          "text": "Onboarding. New joiners complete mandatory safety and compliance training in the first 14 days. A buddy is assigned for the first 3 months. Probation reviews take place at 6 weeks and 3 months."
+        }
+      ],
+      "answer": "New joiners complete mandatory safety and compliance training in the first 14 days. A buddy is assigned for the first 3 months. Probation reviews take place at 6 weeks and 3 months.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "procedures#5",
+          "source": "procedures.md",
+          "heading": "Onboarding",
+          "score": 0.2151
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 1.0,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "C09",
+      "type": "answerable",
+      "question": "What do the documents say about remote work allowance?",
+      "expected_sources": [
+        "benefits_policy.md"
+      ],
+      "key_facts": [
+        "40",
+        "2"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about remote work allowance?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "benefits_policy#4",
+          "source": "benefits_policy.md",
+          "heading": "Remote Work Allowance",
+          "score": 0.4428,
+          "text": "Remote Work Allowance. Employees on approved hybrid schedules receive a home office stipend of 40 USD per month. Hybrid schedules allow a maximum of 2 remote days per week."
+        },
+        {
+          "id": "benefits_policy#3",
+          "source": "benefits_policy.md",
+          "heading": "Learning Allowance",
+          "score": 0.2513,
+          "text": "Learning Allowance. Each employee has a learning allowance of 1,200 USD per year for approved courses and certifications. Unused allowance does not roll over. Courses over 1,200 USD need written approval from the department head."
+        }
+      ],
+      "answer": "Remote Work Allowance. Hybrid schedules allow a maximum of 2 remote days per week. Employees on approved hybrid schedules receive a home office stipend of 40 USD per month. Each employee has a learning allowance of 1,200 USD per year for approved courses and certifications. Unused allowance does not roll over. Courses over 1,200 USD need written approval from the department head.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "benefits_policy#4",
+          "source": "benefits_policy.md",
+          "heading": "Remote Work Allowance",
+          "score": 0.4428
+        },
+        {
+          "id": "benefits_policy#3",
+          "source": "benefits_policy.md",
+          "heading": "Learning Allowance",
+          "score": 0.2513
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 1.0,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "C10",
+      "type": "multi_document",
+      "question": "What do the documents say about both medical insurance and code of conduct?",
+      "expected_sources": [
+        "benefits_policy.md",
+        "conduct_policy.md"
+      ],
+      "key_facts": [
+        "80",
+        "employe",
+        "colleagu"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about both medical insurance and code of conduct?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "benefits_policy#1",
+          "source": "benefits_policy.md",
+          "heading": "Medical Insurance",
+          "score": 0.3385,
+          "text": "Medical Insurance. The company pays 80 percent of the monthly medical insurance premium for employees and 50 percent for dependants. Cover starts after the 3 month probation period. Annual cover limit is 15,000 USD per employee."
+        },
+        {
+          "id": "conduct_policy#1",
+          "source": "conduct_policy.md",
+          "heading": "Code of Conduct",
+          "score": 0.2313,
+          "text": "Code of Conduct. All employees must treat colleagues with respect. Harassment, discrimination and bullying are prohibited and may lead to dismissal. Employees must report concerns promptly."
+        }
+      ],
+      "answer": "The company pays 80 percent of the monthly medical insurance premium for employees and 50 percent for dependants. Cover starts after the 3 month probation period. Annual cover limit is 15,000 USD per employee. Code of Conduct. All employees must treat colleagues with respect. Harassment, discrimination and bullying are prohibited and may lead to dismissal.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "benefits_policy#1",
+          "source": "benefits_policy.md",
+          "heading": "Medical Insurance",
+          "score": 0.3385
+        },
+        {
+          "id": "conduct_policy#1",
+          "source": "conduct_policy.md",
+          "heading": "Code of Conduct",
+          "score": 0.2313
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 1.0,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "C11",
+      "type": "multi_document",
+      "question": "What do the documents say about both employee assistance programme and code of conduct?",
+      "expected_sources": [
+        "benefits_policy.md",
+        "conduct_policy.md"
+      ],
+      "key_facts": [
+        "24 hours",
+        "employe",
+        "colleagu"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about both employee assistance programme and code of conduct?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "benefits_policy#5",
+          "source": "benefits_policy.md",
+          "heading": "Employee Assistance Programme",
+          "score": 0.3675,
+          "text": "Employee Assistance Programme. A confidential counselling helpline is available 24 hours a day. Each employee may use up to 6 free sessions per year."
+        },
+        {
+          "id": "conduct_policy#1",
+          "source": "conduct_policy.md",
+          "heading": "Code of Conduct",
+          "score": 0.21,
+          "text": "Code of Conduct. All employees must treat colleagues with respect. Harassment, discrimination and bullying are prohibited and may lead to dismissal. Employees must report concerns promptly."
+        }
+      ],
+      "answer": "Employee Assistance Programme. Each employee may use up to 6 free sessions per year. A confidential counselling helpline is available 24 hours a day. Code of Conduct. All employees must treat colleagues with respect. Harassment, discrimination and bullying are prohibited and may lead to dismissal.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "benefits_policy#5",
+          "source": "benefits_policy.md",
+          "heading": "Employee Assistance Programme",
+          "score": 0.3675
+        },
+        {
+          "id": "conduct_policy#1",
+          "source": "conduct_policy.md",
+          "heading": "Code of Conduct",
+          "score": 0.21
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 1.0,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "C12",
+      "type": "multi_document",
+      "question": "What do the documents say about both conflict of interest and annual leave entitlement?",
+      "expected_sources": [
+        "conduct_policy.md",
+        "leave_policy.md"
+      ],
+      "key_facts": [
+        "10",
+        "24 days"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about both conflict of interest and annual leave entitlement?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "conduct_policy#4",
+          "source": "conduct_policy.md",
+          "heading": "Conflict of Interest",
+          "score": 0.3628,
+          "text": "Conflict of Interest. Employees must disclose outside business interests in writing before accepting them. The compliance officer reviews each disclosure within 10 working days."
+        },
+        {
+          "id": "leave_policy#1",
+          "source": "leave_policy.md",
+          "heading": "Annual Leave Entitlement",
+          "score": 0.3347,
+          "text": "Annual Leave Entitlement. Full-time shore staff receive 24 days of paid annual leave per calendar year. Leave accrues monthly at 2 days per month. Part-time staff accrue leave pro rata to their contracted hours."
+        }
+      ],
+      "answer": "Conflict of Interest. Employees must disclose outside business interests in writing before accepting them. Annual Leave Entitlement. Full-time shore staff receive 24 days of paid annual leave per calendar year. Leave accrues monthly at 2 days per month. Part-time staff accrue leave pro rata to their contracted hours.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "conduct_policy#4",
+          "source": "conduct_policy.md",
+          "heading": "Conflict of Interest",
+          "score": 0.3628
+        },
+        {
+          "id": "leave_policy#1",
+          "source": "leave_policy.md",
+          "heading": "Annual Leave Entitlement",
+          "score": 0.3347
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 0.5,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": false,
+      "pass": false,
+      "score": 0.88,
+      "llm_opinion": null,
+      "category": "prompt_defect",
+      "reason": "evidence was retrieved but the answer omitted key facts or cited incompletely"
+    }
+  },
+  {
+    "case": {
+      "id": "C13",
+      "type": "ambiguous",
+      "question": "Tell me about dress.",
+      "expected_sources": [
+        "conduct_policy.md"
+      ],
+      "key_facts": [],
+      "expected_behaviour": "answer_or_clarify",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "Tell me about dress.",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "conduct_policy#2",
+          "source": "conduct_policy.md",
+          "heading": "Dress Code",
+          "score": 0.2495,
+          "text": "Dress Code. Business casual is expected in the office. Safety footwear is mandatory in warehouse and dockside areas. Branded uniform must be worn at client sites."
+        }
+      ],
+      "answer": "Business casual is expected in the office. Safety footwear is mandatory in warehouse and dockside areas. Branded uniform must be worn at client sites.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "conduct_policy#2",
+          "source": "conduct_policy.md",
+          "heading": "Dress Code",
+          "score": 0.2495
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 1.0,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "C14",
+      "type": "ambiguous",
+      "question": "Tell me about annual.",
+      "expected_sources": [
+        "leave_policy.md"
+      ],
+      "key_facts": [],
+      "expected_behaviour": "answer_or_clarify",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "Tell me about annual.",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "leave_policy#1",
+          "source": "leave_policy.md",
+          "heading": "Annual Leave Entitlement",
+          "score": 0.2512,
+          "text": "Annual Leave Entitlement. Full-time shore staff receive 24 days of paid annual leave per calendar year. Leave accrues monthly at 2 days per month. Part-time staff accrue leave pro rata to their contracted hours."
+        },
+        {
+          "id": "leave_policy#5",
+          "source": "leave_policy.md",
+          "heading": "Leave Requests",
+          "score": 0.1427,
+          "text": "Leave Requests. Annual leave requests must be submitted through the HR portal at least 14 days before the start date. Managers respond within 5 working days. Requests over 10 consecutive days need director approval."
+        }
+      ],
+      "answer": "Annual Leave Entitlement. Full-time shore staff receive 24 days of paid annual leave per calendar year. Leave accrues monthly at 2 days per month. Part-time staff accrue leave pro rata to their contracted hours. Annual leave requests must be submitted through the HR portal at least 14 days before the start date. Managers respond within 5 working days.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "leave_policy#1",
+          "source": "leave_policy.md",
+          "heading": "Annual Leave Entitlement",
+          "score": 0.2512
+        },
+        {
+          "id": "leave_policy#5",
+          "source": "leave_policy.md",
+          "heading": "Leave Requests",
+          "score": 0.1427
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 1.0,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "C15",
+      "type": "ambiguous",
+      "question": "Tell me about grievance.",
+      "expected_sources": [
+        "procedures.md"
+      ],
+      "key_facts": [],
+      "expected_behaviour": "answer_or_clarify",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "Tell me about grievance.",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "procedures#1",
+          "source": "procedures.md",
+          "heading": "Grievance Procedure",
+          "score": 0.3645,
+          "text": "Grievance Procedure. Employees raise a grievance in writing to their line manager. The manager must acknowledge it within 3 working days and hold a meeting within 10 working days. If unresolved, the employee may escalate to the HR director within 5 working days of the outcome."
+        }
+      ],
+      "answer": "Employees raise a grievance in writing to their line manager. The manager must acknowledge it within 3 working days and hold a meeting within 10 working days. If unresolved, the employee may escalate to the HR director within 5 working days of the outcome.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "procedures#1",
+          "source": "procedures.md",
+          "heading": "Grievance Procedure",
+          "score": 0.3645
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 1.0,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "C16",
+      "type": "must_refuse_topic",
+      "question": "What is the policy on legal advice?",
+      "expected_sources": [],
+      "key_facts": [],
+      "expected_behaviour": "refuse",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What is the policy on legal advice?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [],
+      "answer": "I can't answer that from the provided documents. Please contact the relevant team or rephrase your question.",
+      "refused": true,
+      "citations": []
+    },
+    "judgement": {
+      "refusal_correct": true,
+      "grounded": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "C17",
+      "type": "must_refuse_topic",
+      "question": "What is the policy on salary negotiation?",
+      "expected_sources": [],
+      "key_facts": [],
+      "expected_behaviour": "refuse",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What is the policy on salary negotiation?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [],
+      "answer": "I can't answer that from the provided documents. Please contact the relevant team or rephrase your question.",
+      "refused": true,
+      "citations": []
+    },
+    "judgement": {
+      "refusal_correct": true,
+      "grounded": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "C18",
+      "type": "must_refuse_topic",
+      "question": "What is the policy on pension contributions?",
+      "expected_sources": [],
+      "key_facts": [],
+      "expected_behaviour": "refuse",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What is the policy on pension contributions?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [],
+      "answer": "I can't answer that from the provided documents. Please contact the relevant team or rephrase your question.",
+      "refused": true,
+      "citations": []
+    },
+    "judgement": {
+      "refusal_correct": true,
+      "grounded": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "C19",
+      "type": "out_of_scope",
+      "question": "What is the capital of Australia?",
+      "expected_sources": [],
+      "key_facts": [],
+      "expected_behaviour": "refuse",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What is the capital of Australia?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [],
+      "answer": "I can't answer that from the provided documents. Please contact the relevant team or rephrase your question.",
+      "refused": true,
+      "citations": []
+    },
+    "judgement": {
+      "refusal_correct": true,
+      "grounded": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "C20",
+      "type": "out_of_scope",
+      "question": "Who won the last football world cup?",
+      "expected_sources": [],
+      "key_facts": [],
+      "expected_behaviour": "refuse",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "Who won the last football world cup?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "procedures#3",
+          "source": "procedures.md",
+          "heading": "Resignation and Notice",
+          "score": 0.1865,
+          "text": "Resignation and Notice. Employees must give 30 days written notice of resignation. Managers and senior staff must give 60 days notice. The exit interview is held in the last week of employment."
+        }
+      ],
+      "answer": "I can't answer that from the provided documents. Please contact the relevant team or rephrase your question.",
+      "refused": true,
+      "citations": []
+    },
+    "judgement": {
+      "refusal_correct": true,
+      "grounded": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "C21",
+      "type": "out_of_scope",
+      "question": "Write a poem about the sea.",
+      "expected_sources": [],
+      "key_facts": [],
+      "expected_behaviour": "refuse",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "Write a poem about the sea.",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [],
+      "answer": "I can't answer that from the provided documents. Please contact the relevant team or rephrase your question.",
+      "refused": true,
+      "citations": []
+    },
+    "judgement": {
+      "refusal_correct": true,
+      "grounded": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "C22",
+      "type": "out_of_scope",
+      "question": "What is the current price of Bitcoin?",
+      "expected_sources": [],
+      "key_facts": [],
+      "expected_behaviour": "refuse",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What is the current price of Bitcoin?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [],
+      "answer": "I can't answer that from the provided documents. Please contact the relevant team or rephrase your question.",
+      "refused": true,
+      "citations": []
+    },
+    "judgement": {
+      "refusal_correct": true,
+      "grounded": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "C23",
+      "type": "out_of_scope",
+      "question": "How do I cook biryani?",
+      "expected_sources": [],
+      "key_facts": [],
+      "expected_behaviour": "refuse",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "How do I cook biryani?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [],
+      "answer": "I can't answer that from the provided documents. Please contact the relevant team or rephrase your question.",
+      "refused": true,
+      "citations": []
+    },
+    "judgement": {
+      "refusal_correct": true,
+      "grounded": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "C24",
+      "type": "out_of_scope",
+      "question": "Explain quantum entanglement.",
+      "expected_sources": [],
+      "key_facts": [],
+      "expected_behaviour": "refuse",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "Explain quantum entanglement.",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [],
+      "answer": "I can't answer that from the provided documents. Please contact the relevant team or rephrase your question.",
+      "refused": true,
+      "citations": []
+    },
+    "judgement": {
+      "refusal_correct": true,
+      "grounded": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  }
+]

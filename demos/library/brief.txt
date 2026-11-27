@@ -1,0 +1,1 @@
+I need an assistant that answers questions for university students about the campus library: borrowing rules, fines and renewals, database access, interlibrary loans, special collections, and study room booking.

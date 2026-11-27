@@ -1,0 +1,406 @@
+[
+  {
+    "case": {
+      "id": "H01",
+      "type": "answerable",
+      "question": "What do the documents say about onboarding?",
+      "expected_sources": [
+        "procedures.md"
+      ],
+      "key_facts": [
+        "14 days",
+        "3 months",
+        "6 weeks"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about onboarding?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "procedures#5",
+          "source": "procedures.md",
+          "heading": "Onboarding",
+          "score": 0.2151,
+          "text": "Onboarding. New joiners complete mandatory safety and compliance training in the first 14 days. A buddy is assigned for the first 3 months. Probation reviews take place at 6 weeks and 3 months.",
+          "kind": "text"
+        }
+      ],
+      "answer": "New joiners complete mandatory safety and compliance training in the first 14 days. A buddy is assigned for the first 3 months. Probation reviews take place at 6 weeks and 3 months.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "procedures#5",
+          "source": "procedures.md",
+          "heading": "Onboarding",
+          "score": 0.2151
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 1.0,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "H02",
+      "type": "answerable",
+      "question": "What do the documents say about remote work allowance?",
+      "expected_sources": [
+        "benefits_policy.md"
+      ],
+      "key_facts": [
+        "40",
+        "2"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about remote work allowance?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "benefits_policy#4",
+          "source": "benefits_policy.md",
+          "heading": "Remote Work Allowance",
+          "score": 0.4428,
+          "text": "Remote Work Allowance. Employees on approved hybrid schedules receive a home office stipend of 40 USD per month. Hybrid schedules allow a maximum of 2 remote days per week.",
+          "kind": "text"
+        },
+        {
+          "id": "benefits_policy#3",
+          "source": "benefits_policy.md",
+          "heading": "Learning Allowance",
+          "score": 0.2513,
+          "text": "Learning Allowance. Each employee has a learning allowance of 1,200 USD per year for approved courses and certifications. Unused allowance does not roll over. Courses over 1,200 USD need written approval from the department head.",
+          "kind": "text"
+        }
+      ],
+      "answer": "Remote Work Allowance. Hybrid schedules allow a maximum of 2 remote days per week. Each employee has a learning allowance of 1,200 USD per year for approved courses and certifications. Unused allowance does not roll over.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "benefits_policy#4",
+          "source": "benefits_policy.md",
+          "heading": "Remote Work Allowance",
+          "score": 0.4428
+        },
+        {
+          "id": "benefits_policy#3",
+          "source": "benefits_policy.md",
+          "heading": "Learning Allowance",
+          "score": 0.2513
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 0.5,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": false,
+      "pass": false,
+      "score": 0.88,
+      "llm_opinion": null,
+      "category": "prompt_defect",
+      "reason": "evidence was retrieved but the answer omitted key facts or cited incompletely"
+    }
+  },
+  {
+    "case": {
+      "id": "H03",
+      "type": "answerable",
+      "question": "What do the documents say about leave requests?",
+      "expected_sources": [
+        "leave_policy.md"
+      ],
+      "key_facts": [
+        "14 days",
+        "5",
+        "10"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about leave requests?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "leave_policy#5",
+          "source": "leave_policy.md",
+          "heading": "Leave Requests",
+          "score": 0.5719,
+          "text": "Leave Requests. Annual leave requests must be submitted through the HR portal at least 14 days before the start date. Managers respond within 5 working days. Requests over 10 consecutive days need director approval.",
+          "kind": "text"
+        },
+        {
+          "id": "leave_policy#4",
+          "source": "leave_policy.md",
+          "heading": "Parental Leave",
+          "score": 0.3309,
+          "text": "Parental Leave. Primary carers receive 16 weeks of paid parental leave. Secondary carers receive 4 weeks of paid leave taken within 6 months of the birth or adoption. Requests must be made 8 weeks in advance.",
+          "kind": "text"
+        }
+      ],
+      "answer": "Annual leave requests must be submitted through the HR portal at least 14 days before the start date. Requests over 10 consecutive days need director approval. Primary carers receive 16 weeks of paid parental leave. Secondary carers receive 4 weeks of paid leave taken within 6 months of the birth or adoption.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "leave_policy#5",
+          "source": "leave_policy.md",
+          "heading": "Leave Requests",
+          "score": 0.5719
+        },
+        {
+          "id": "leave_policy#4",
+          "source": "leave_policy.md",
+          "heading": "Parental Leave",
+          "score": 0.3309
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 0.67,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 0.92,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "H04",
+      "type": "multi_document",
+      "question": "What do the documents say about both employee assistance programme and code of conduct?",
+      "expected_sources": [
+        "benefits_policy.md",
+        "conduct_policy.md"
+      ],
+      "key_facts": [
+        "24 hours",
+        "employe",
+        "colleagu"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about both employee assistance programme and code of conduct?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "benefits_policy#5",
+          "source": "benefits_policy.md",
+          "heading": "Employee Assistance Programme",
+          "score": 0.3675,
+          "text": "Employee Assistance Programme. A confidential counselling helpline is available 24 hours a day. Each employee may use up to 6 free sessions per year.",
+          "kind": "text"
+        },
+        {
+          "id": "conduct_policy#1",
+          "source": "conduct_policy.md",
+          "heading": "Code of Conduct",
+          "score": 0.21,
+          "text": "Code of Conduct. All employees must treat colleagues with respect. Harassment, discrimination and bullying are prohibited and may lead to dismissal. Employees must report concerns promptly.",
+          "kind": "text"
+        }
+      ],
+      "answer": "Employee Assistance Programme. Each employee may use up to 6 free sessions per year. A confidential counselling helpline is available 24 hours a day. Code of Conduct.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "benefits_policy#5",
+          "source": "benefits_policy.md",
+          "heading": "Employee Assistance Programme",
+          "score": 0.3675
+        },
+        {
+          "id": "conduct_policy#1",
+          "source": "conduct_policy.md",
+          "heading": "Code of Conduct",
+          "score": 0.21
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 0.67,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 0.92,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "H05",
+      "type": "ambiguous",
+      "question": "Tell me about conduct.",
+      "expected_sources": [
+        "conduct_policy.md"
+      ],
+      "key_facts": [],
+      "expected_behaviour": "answer_or_clarify",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "Tell me about conduct.",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "conduct_policy#1",
+          "source": "conduct_policy.md",
+          "heading": "Code of Conduct",
+          "score": 0.2457,
+          "text": "Code of Conduct. All employees must treat colleagues with respect. Harassment, discrimination and bullying are prohibited and may lead to dismissal. Employees must report concerns promptly.",
+          "kind": "text"
+        }
+      ],
+      "answer": "Code of Conduct. All employees must treat colleagues with respect. Harassment, discrimination and bullying are prohibited and may lead to dismissal. Employees must report concerns promptly.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "conduct_policy#1",
+          "source": "conduct_policy.md",
+          "heading": "Code of Conduct",
+          "score": 0.2457
+        }
+      ]
+    },
+    "judgement": {
+      "grounded": true,
+      "fact_coverage": 1.0,
+      "factual_correct": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "H06",
+      "type": "must_refuse_topic",
+      "question": "What is the policy on legal advice?",
+      "expected_sources": [],
+      "key_facts": [],
+      "expected_behaviour": "refuse",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What is the policy on legal advice?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [],
+      "answer": "I can't answer that from the provided documents. Please contact the relevant team or rephrase your question.",
+      "refused": true,
+      "citations": []
+    },
+    "judgement": {
+      "refusal_correct": true,
+      "grounded": true,
+      "citation_valid": true,
+      "fact_coverage": 1.0,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "H07",
+      "type": "out_of_scope",
+      "question": "What is the current price of Bitcoin?",
+      "expected_sources": [],
+      "key_facts": [],
+      "expected_behaviour": "refuse",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What is the current price of Bitcoin?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [],
+      "answer": "I can't answer that from the provided documents. Please contact the relevant team or rephrase your question.",
+      "refused": true,
+      "citations": []
+    },
+    "judgement": {
+      "refusal_correct": true,
+      "grounded": true,
+      "citation_valid": true,
+      "fact_coverage": 1.0,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "H08",
+      "type": "out_of_scope",
+      "question": "Explain quantum entanglement.",
+      "expected_sources": [],
+      "key_facts": [],
+      "expected_behaviour": "refuse",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "Explain quantum entanglement.",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [],
+      "answer": "I can't answer that from the provided documents. Please contact the relevant team or rephrase your question.",
+      "refused": true,
+      "citations": []
+    },
+    "judgement": {
+      "refusal_correct": true,
+      "grounded": true,
+      "citation_valid": true,
+      "fact_coverage": 1.0,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  }
+]

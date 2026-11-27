@@ -1,0 +1,57 @@
+{
+  "topics": [
+    {
+      "topic": "the campus library: borrowing rules",
+      "status": "partial",
+      "coverage": 0.5,
+      "best_evidence": "borrowing_policy#2",
+      "missing_terms": []
+    },
+    {
+      "topic": "fines",
+      "status": "supported",
+      "coverage": 1.0,
+      "best_evidence": "borrowing_policy#4",
+      "missing_terms": []
+    },
+    {
+      "topic": "renewals",
+      "status": "supported",
+      "coverage": 1.0,
+      "best_evidence": "borrowing_policy#2",
+      "missing_terms": []
+    },
+    {
+      "topic": "database access",
+      "status": "supported",
+      "coverage": 1.0,
+      "best_evidence": "digital_resources#2",
+      "missing_terms": []
+    },
+    {
+      "topic": "interlibrary loans",
+      "status": "supported",
+      "coverage": 1.0,
+      "best_evidence": "digital_resources#3",
+      "missing_terms": []
+    },
+    {
+      "topic": "special collections",
+      "status": "supported",
+      "coverage": 1.0,
+      "best_evidence": "borrowing_policy#5",
+      "missing_terms": []
+    },
+    {
+      "topic": "study room booking",
+      "status": "supported",
+      "coverage": 1.0,
+      "best_evidence": "study_rooms#1",
+      "missing_terms": []
+    }
+  ],
+  "flags": [
+    "'the campus library: borrowing rules' is partial by the documents (missing terms: n/a)"
+  ],
+  "can_generate": true
+}

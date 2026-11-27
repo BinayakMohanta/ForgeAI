@@ -1,0 +1,4 @@
+# Synthesis prompts used to create the library demo documents
+1. "Write a synthetic university library borrowing policy in markdown. Use '## ' sections for Loan Periods and Limits, Renewals, Recalls, Fines, and Special Collections. Include concrete numbers (days, GBP, limits). Do NOT mention parking, printing credits, or IT support."
+2. "Write a synthetic library digital resources policy in markdown. Sections: Remote Access, Database Categories, Interlibrary Loans, E-books and E-journals, Copyright. Include numbers (days, GBP, free request allowances). Do NOT mention AI tools or generative AI usage."
+3. "Write a synthetic library study rooms policy in markdown. Sections: Bookable Study Rooms, Booking Rules, Silent Study Zones, Collaborative Spaces, Accessibility. Concrete numbers only. Do NOT mention parking or catering."

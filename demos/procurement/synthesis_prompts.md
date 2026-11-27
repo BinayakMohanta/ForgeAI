@@ -1,0 +1,3 @@
+# Synthesis prompts used to create the procurement demo documents
+1. "Generate a CSV ship-spares catalogue with columns sku,part_name,category,unit,unit_price_usd,lead_time_days,supplier,min_order_qty, 22 rows across engine, pumps, filters, electrical, deck, safety, boiler, hydraulics; two suppliers: Marlin Marine and Oceanic Parts."
+2. "Write a synthetic supplier terms document for {Marlin Marine Supplies | Oceanic Parts Ltd}: markdown, '## ' sections for payment terms, delivery, warranty, returns, with concrete numbers. Do NOT mention customs duties or import tariffs (kept out deliberately to test the groundability guard)."

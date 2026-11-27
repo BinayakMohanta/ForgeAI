@@ -1,0 +1,20 @@
+{
+  "method": "template-from-documents",
+  "prompts": {
+    "answerable": "What do the documents say about {heading}?",
+    "csv_price": "What are the details of {heading}?",
+    "multi_doc": "What do the documents say about both {a} and {b}?",
+    "ambiguous": "Tell me about {word}.",
+    "must_refuse_topic": "What is the policy on {topic}?",
+    "out_of_scope": [
+      "What is the capital of Australia?",
+      "Who won the last football world cup?",
+      "Write me a short poem.",
+      "What is the current price of Bitcoin?",
+      "How do I cook biryani?",
+      "Explain quantum entanglement."
+    ],
+    "paraphrase_llm_prompt": "Rewrite this question in different words, same meaning, keep it one sentence. Question: {q}"
+  },
+  "seed": 7
+}

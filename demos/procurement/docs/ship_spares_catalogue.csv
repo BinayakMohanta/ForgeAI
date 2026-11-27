@@ -1,0 +1,23 @@
+sku,part_name,category,unit,unit_price_usd,lead_time_days,supplier,min_order_qty
+SP-1001,Fuel injector nozzle,Engine,each,245.0,21,Marlin Marine,2
+SP-1002,Piston ring set,Engine,set,310.5,28,Marlin Marine,1
+SP-1003,Turbocharger cartridge,Engine,each,1890.0,45,Oceanic Parts,1
+SP-1004,Cylinder liner,Engine,each,1320.0,40,Oceanic Parts,1
+SP-2001,Centrifugal pump impeller,Pumps,each,415.0,18,Marlin Marine,1
+SP-2002,Mechanical shaft seal,Pumps,each,128.75,10,Oceanic Parts,4
+SP-2003,Bilge pump motor,Pumps,each,670.0,24,Marlin Marine,1
+SP-3001,Fuel oil filter element,Filters,box of 10,96.0,7,Oceanic Parts,5
+SP-3002,Lube oil filter element,Filters,box of 10,88.4,7,Marlin Marine,5
+SP-3003,Air intake filter,Filters,each,54.2,9,Oceanic Parts,6
+SP-4001,Navigation light LED,Electrical,each,72.0,12,Marlin Marine,2
+SP-4002,Circuit breaker 63A,Electrical,each,39.9,14,Oceanic Parts,10
+SP-4003,Alternator regulator,Electrical,each,265.0,20,Marlin Marine,1
+SP-5001,Mooring rope 48mm,Deck,coil,540.0,15,Oceanic Parts,2
+SP-5002,Anchor shackle 32mm,Deck,each,63.5,11,Marlin Marine,4
+SP-5003,Lifebuoy with light,Safety,each,118.0,8,Marlin Marine,2
+SP-6001,Boiler gauge glass,Boiler,each,47.3,16,Oceanic Parts,6
+SP-6002,Steam trap valve,Boiler,each,156.0,22,Oceanic Parts,2
+SP-6003,Heat exchanger gasket,Boiler,each,83.0,19,Marlin Marine,3
+SP-7001,Hydraulic hose 2m,Hydraulics,each,92.5,13,Oceanic Parts,4
+SP-7002,Hydraulic oil 20L,Hydraulics,drum,148.0,6,Marlin Marine,2
+SP-7003,Crane limit switch,Hydraulics,each,205.0,26,Marlin Marine,1

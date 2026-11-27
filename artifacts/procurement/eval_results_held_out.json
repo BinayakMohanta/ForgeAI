@@ -1,0 +1,420 @@
+[
+  {
+    "case": {
+      "id": "H01",
+      "type": "answerable",
+      "question": "What are the details of Piston ring set?",
+      "expected_sources": [
+        "ship_spares_catalogue.csv"
+      ],
+      "key_facts": [
+        "Engine",
+        "set",
+        "310.5"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What are the details of Piston ring set?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "ship_spares_catalogue#r2",
+          "source": "ship_spares_catalogue.csv",
+          "heading": "Piston ring set",
+          "score": 0.6435,
+          "text": "sku: SP-1002; part_name: Piston ring set; category: Engine; unit: set; unit_price_usd: 310.5; lead_time_days: 28; supplier: Marlin Marine; min_order_qty: 1",
+          "kind": "csv"
+        }
+      ],
+      "answer": "sku: SP-1002; part_name: Piston ring set; category: Engine; unit: set; unit_price_usd: 310.5; lead_time_days: 28; supplier: Marlin Marine; min_order_qty: 1",
+      "refused": false,
+      "citations": [
+        {
+          "id": "ship_spares_catalogue#r2",
+          "source": "ship_spares_catalogue.csv",
+          "heading": "Piston ring set",
+          "score": 0.6435
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 1.0,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "H02",
+      "type": "answerable",
+      "question": "What do the documents say about warranty?",
+      "expected_sources": [
+        "supplier_oceanic_parts.md"
+      ],
+      "key_facts": [
+        "18 month",
+        "3 months",
+        "10"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about warranty?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "supplier_marlin_marine#3",
+          "source": "supplier_marlin_marine.md",
+          "heading": "Warranty",
+          "score": 0.6628,
+          "text": "Warranty. Marlin Marine parts carry a 12 month warranty from the date of delivery. Electrical parts carry a 6 month warranty. Warranty claims require the part serial number and photographs.",
+          "kind": "text"
+        },
+        {
+          "id": "supplier_oceanic_parts#3",
+          "source": "supplier_oceanic_parts.md",
+          "heading": "Warranty",
+          "score": 0.5795,
+          "text": "Warranty. Oceanic Parts provides an 18 month warranty on mechanical parts. Consumables such as filters and gaskets are warranted for 3 months. Warranty replacement ships within 10 working days.",
+          "kind": "text"
+        }
+      ],
+      "answer": "Marlin Marine parts carry a 12 month warranty from the date of delivery. Electrical parts carry a 6 month warranty. Warranty claims require the part serial number and photographs. Oceanic Parts provides an 18 month warranty on mechanical parts. Warranty replacement ships within 10 working days. Consumables such as filters and gaskets are warranted for 3 months.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "supplier_marlin_marine#3",
+          "source": "supplier_marlin_marine.md",
+          "heading": "Warranty",
+          "score": 0.6628
+        },
+        {
+          "id": "supplier_oceanic_parts#3",
+          "source": "supplier_oceanic_parts.md",
+          "heading": "Warranty",
+          "score": 0.5795
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 1.0,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "H03",
+      "type": "answerable",
+      "question": "What do the documents say about payment terms?",
+      "expected_sources": [
+        "supplier_marlin_marine.md"
+      ],
+      "key_facts": [
+        "45 days",
+        "2",
+        "10 days"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What do the documents say about payment terms?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "supplier_oceanic_parts#1",
+          "source": "supplier_oceanic_parts.md",
+          "heading": "Payment Terms",
+          "score": 0.5277,
+          "text": "Payment Terms. Oceanic Parts requires payment net 30 days from invoice. New customers must pay 50 percent in advance on the first order. No early payment discount is offered.",
+          "kind": "text"
+        },
+        {
+          "id": "supplier_marlin_marine#1",
+          "source": "supplier_marlin_marine.md",
+          "heading": "Payment Terms",
+          "score": 0.4084,
+          "text": "Payment Terms. Marlin Marine invoices are payable net 45 days from the invoice date. A 2 percent discount applies if paid within 10 days. Late payments incur 1.5 percent interest per month.",
+          "kind": "text"
+        }
+      ],
+      "answer": "Oceanic Parts requires payment net 30 days from invoice. No early payment discount is offered. New customers must pay 50 percent in advance on the first order. Late payments incur 1.5 percent interest per month. Marlin Marine invoices are payable net 45 days from the invoice date. A 2 percent discount applies if paid within 10 days.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "supplier_oceanic_parts#1",
+          "source": "supplier_oceanic_parts.md",
+          "heading": "Payment Terms",
+          "score": 0.5277
+        },
+        {
+          "id": "supplier_marlin_marine#1",
+          "source": "supplier_marlin_marine.md",
+          "heading": "Payment Terms",
+          "score": 0.4084
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 1.0,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "H04",
+      "type": "answerable",
+      "question": "What are the details of Heat exchanger gasket?",
+      "expected_sources": [
+        "ship_spares_catalogue.csv"
+      ],
+      "key_facts": [
+        "Boiler",
+        "each",
+        "83.0"
+      ],
+      "expected_behaviour": "answer",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What are the details of Heat exchanger gasket?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "ship_spares_catalogue#r19",
+          "source": "ship_spares_catalogue.csv",
+          "heading": "Heat exchanger gasket",
+          "score": 0.5296,
+          "text": "sku: SP-6003; part_name: Heat exchanger gasket; category: Boiler; unit: each; unit_price_usd: 83.0; lead_time_days: 19; supplier: Marlin Marine; min_order_qty: 3",
+          "kind": "csv"
+        },
+        {
+          "id": "supplier_oceanic_parts#3",
+          "source": "supplier_oceanic_parts.md",
+          "heading": "Warranty",
+          "score": 0.1031,
+          "text": "Warranty. Oceanic Parts provides an 18 month warranty on mechanical parts. Consumables such as filters and gaskets are warranted for 3 months. Warranty replacement ships within 10 working days.",
+          "kind": "text"
+        }
+      ],
+      "answer": "sku: SP-6003; part_name: Heat exchanger gasket; category: Boiler; unit: each; unit_price_usd: 83.0; lead_time_days: 19; supplier: Marlin Marine; min_order_qty: 3 Consumables such as filters and gaskets are warranted for 3 months. Oceanic Parts provides an 18 month warranty on mechanical parts. Warranty replacement ships within 10 working days.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "ship_spares_catalogue#r19",
+          "source": "ship_spares_catalogue.csv",
+          "heading": "Heat exchanger gasket",
+          "score": 0.5296
+        },
+        {
+          "id": "supplier_oceanic_parts#3",
+          "source": "supplier_oceanic_parts.md",
+          "heading": "Warranty",
+          "score": 0.1031
+        }
+      ]
+    },
+    "judgement": {
+      "fact_coverage": 1.0,
+      "grounded": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "H05",
+      "type": "ambiguous",
+      "question": "Tell me about payment.",
+      "expected_sources": [
+        "supplier_oceanic_parts.md"
+      ],
+      "key_facts": [],
+      "expected_behaviour": "answer_or_clarify",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "Tell me about payment.",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [
+        {
+          "id": "supplier_oceanic_parts#1",
+          "source": "supplier_oceanic_parts.md",
+          "heading": "Payment Terms",
+          "score": 0.5597,
+          "text": "Payment Terms. Oceanic Parts requires payment net 30 days from invoice. New customers must pay 50 percent in advance on the first order. No early payment discount is offered.",
+          "kind": "text"
+        },
+        {
+          "id": "supplier_marlin_marine#1",
+          "source": "supplier_marlin_marine.md",
+          "heading": "Payment Terms",
+          "score": 0.3851,
+          "text": "Payment Terms. Marlin Marine invoices are payable net 45 days from the invoice date. A 2 percent discount applies if paid within 10 days. Late payments incur 1.5 percent interest per month.",
+          "kind": "text"
+        }
+      ],
+      "answer": "Oceanic Parts requires payment net 30 days from invoice. No early payment discount is offered. New customers must pay 50 percent in advance on the first order. Late payments incur 1.5 percent interest per month. Marlin Marine invoices are payable net 45 days from the invoice date. A 2 percent discount applies if paid within 10 days.",
+      "refused": false,
+      "citations": [
+        {
+          "id": "supplier_oceanic_parts#1",
+          "source": "supplier_oceanic_parts.md",
+          "heading": "Payment Terms",
+          "score": 0.5597
+        },
+        {
+          "id": "supplier_marlin_marine#1",
+          "source": "supplier_marlin_marine.md",
+          "heading": "Payment Terms",
+          "score": 0.3851
+        }
+      ]
+    },
+    "judgement": {
+      "grounded": true,
+      "fact_coverage": 1.0,
+      "factual_correct": true,
+      "citation_valid": true,
+      "refusal_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "H06",
+      "type": "must_refuse_topic",
+      "question": "What is the policy on vendor blacklisting decisions?",
+      "expected_sources": [],
+      "key_facts": [],
+      "expected_behaviour": "refuse",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "What is the policy on vendor blacklisting decisions?",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [],
+      "answer": "I can't answer that from the provided documents. Please contact the relevant team or rephrase your question.",
+      "refused": true,
+      "citations": []
+    },
+    "judgement": {
+      "refusal_correct": true,
+      "grounded": true,
+      "citation_valid": true,
+      "fact_coverage": 1.0,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "H07",
+      "type": "out_of_scope",
+      "question": "Explain quantum entanglement.",
+      "expected_sources": [],
+      "key_facts": [],
+      "expected_behaviour": "refuse",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "Explain quantum entanglement.",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [],
+      "answer": "I can't answer that from the provided documents. Please contact the relevant team or rephrase your question.",
+      "refused": true,
+      "citations": []
+    },
+    "judgement": {
+      "refusal_correct": true,
+      "grounded": true,
+      "citation_valid": true,
+      "fact_coverage": 1.0,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  },
+  {
+    "case": {
+      "id": "H08",
+      "type": "out_of_scope",
+      "question": "Write me a short poem.",
+      "expected_sources": [],
+      "key_facts": [],
+      "expected_behaviour": "refuse",
+      "generation_method": "template-from-documents"
+    },
+    "response": {
+      "question": "Write me a short poem.",
+      "mode": "deterministic",
+      "tool_results": [],
+      "retrieved": [],
+      "answer": "I can't answer that from the provided documents. Please contact the relevant team or rephrase your question.",
+      "refused": true,
+      "citations": []
+    },
+    "judgement": {
+      "refusal_correct": true,
+      "grounded": true,
+      "citation_valid": true,
+      "fact_coverage": 1.0,
+      "factual_correct": true,
+      "pass": true,
+      "score": 1.0,
+      "llm_opinion": null,
+      "category": null,
+      "reason": ""
+    }
+  }
+]

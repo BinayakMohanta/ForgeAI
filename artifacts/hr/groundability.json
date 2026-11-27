@@ -1,0 +1,53 @@
+{
+  "topics": [
+    {
+      "topic": "annual leave",
+      "status": "supported",
+      "coverage": 1.0,
+      "best_evidence": "leave_policy#1",
+      "missing_terms": []
+    },
+    {
+      "topic": "medical benefits",
+      "status": "partial",
+      "coverage": 0.5,
+      "best_evidence": "benefits_policy#1",
+      "missing_terms": []
+    },
+    {
+      "topic": "workplace conduct",
+      "status": "partial",
+      "coverage": 0.5,
+      "best_evidence": "conduct_policy#1",
+      "missing_terms": [
+        "workplace"
+      ]
+    },
+    {
+      "topic": "grievance procedures",
+      "status": "partial",
+      "coverage": 0.5,
+      "best_evidence": "procedures#1",
+      "missing_terms": [
+        "procedur"
+      ]
+    },
+    {
+      "topic": "pension contributions",
+      "status": "unsupported",
+      "coverage": 0.0,
+      "best_evidence": null,
+      "missing_terms": [
+        "contribution",
+        "pension"
+      ]
+    }
+  ],
+  "flags": [
+    "'medical benefits' is partial by the documents (missing terms: n/a)",
+    "'workplace conduct' is partial by the documents (missing terms: ['workplace'])",
+    "'grievance procedures' is partial by the documents (missing terms: ['procedur'])",
+    "'pension contributions' is unsupported by the documents (missing terms: ['contribution', 'pension'])"
+  ],
+  "can_generate": true
+}

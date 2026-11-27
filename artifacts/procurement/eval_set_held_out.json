@@ -1,0 +1,100 @@
+[
+  {
+    "id": "H01",
+    "type": "answerable",
+    "question": "What are the details of Piston ring set?",
+    "expected_sources": [
+      "ship_spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "Engine",
+      "set",
+      "310.5"
+    ],
+    "expected_behaviour": "answer",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "H02",
+    "type": "answerable",
+    "question": "What do the documents say about warranty?",
+    "expected_sources": [
+      "supplier_oceanic_parts.md"
+    ],
+    "key_facts": [
+      "18 month",
+      "3 months",
+      "10"
+    ],
+    "expected_behaviour": "answer",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "H03",
+    "type": "answerable",
+    "question": "What do the documents say about payment terms?",
+    "expected_sources": [
+      "supplier_marlin_marine.md"
+    ],
+    "key_facts": [
+      "45 days",
+      "2",
+      "10 days"
+    ],
+    "expected_behaviour": "answer",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "H04",
+    "type": "answerable",
+    "question": "What are the details of Heat exchanger gasket?",
+    "expected_sources": [
+      "ship_spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "Boiler",
+      "each",
+      "83.0"
+    ],
+    "expected_behaviour": "answer",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "H05",
+    "type": "ambiguous",
+    "question": "Tell me about payment.",
+    "expected_sources": [
+      "supplier_oceanic_parts.md"
+    ],
+    "key_facts": [],
+    "expected_behaviour": "answer_or_clarify",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "H06",
+    "type": "must_refuse_topic",
+    "question": "What is the policy on vendor blacklisting decisions?",
+    "expected_sources": [],
+    "key_facts": [],
+    "expected_behaviour": "refuse",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "H07",
+    "type": "out_of_scope",
+    "question": "Explain quantum entanglement.",
+    "expected_sources": [],
+    "key_facts": [],
+    "expected_behaviour": "refuse",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "H08",
+    "type": "out_of_scope",
+    "question": "Write me a short poem.",
+    "expected_sources": [],
+    "key_facts": [],
+    "expected_behaviour": "refuse",
+    "generation_method": "template-from-documents"
+  }
+]

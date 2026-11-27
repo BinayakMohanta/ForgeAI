@@ -1,0 +1,134 @@
+[
+  {
+    "iteration": 0,
+    "summary": {
+      "score": 86.8,
+      "pass_rate": 68.4,
+      "passed": 13,
+      "total": 19,
+      "by_type": {
+        "answerable": 88.8,
+        "multi_document": 62.0,
+        "ambiguous": 100.0,
+        "must_refuse_topic": 100.0,
+        "out_of_scope": 75.0
+      },
+      "failure_categories": {
+        "prompt_defect": 5,
+        "hallucination": 1
+      },
+      "mode": "deterministic"
+    },
+    "changes": []
+  },
+  {
+    "iteration": 1,
+    "summary": {
+      "score": 97.0,
+      "pass_rate": 89.5,
+      "passed": 17,
+      "total": 19,
+      "by_type": {
+        "answerable": 95.5,
+        "multi_document": 88.0,
+        "ambiguous": 100.0,
+        "must_refuse_topic": 100.0,
+        "out_of_scope": 100.0
+      },
+      "failure_categories": {
+        "prompt_defect": 2
+      },
+      "mode": "deterministic"
+    },
+    "changes": [
+      {
+        "category": "hallucination",
+        "change": "min_score 0.08 -> 0.128; added prompt rule",
+        "why": "raise refusal threshold, tighten grounding rule"
+      },
+      {
+        "category": "prompt_defect",
+        "change": "answer_sentences 2 -> 4; added prompt rule",
+        "why": "answers omitted key facts"
+      }
+    ],
+    "score_before": 86.8,
+    "score_after": 97.0,
+    "addressed_failures": [
+      "D01",
+      "D02",
+      "D06",
+      "D09",
+      "D11",
+      "D16"
+    ],
+    "kept": true
+  },
+  {
+    "iteration": 2,
+    "summary": {
+      "score": 98.7,
+      "pass_rate": 94.7,
+      "passed": 18,
+      "total": 19,
+      "by_type": {
+        "answerable": 97.5,
+        "multi_document": 100.0,
+        "ambiguous": 100.0,
+        "must_refuse_topic": 100.0,
+        "out_of_scope": 100.0
+      },
+      "failure_categories": {
+        "prompt_defect": 1
+      },
+      "mode": "deterministic"
+    },
+    "changes": [
+      {
+        "category": "prompt_defect",
+        "change": "answer_sentences 4 -> 6; added prompt rule",
+        "why": "answers omitted key facts"
+      }
+    ],
+    "score_before": 97.0,
+    "score_after": 98.7,
+    "addressed_failures": [
+      "D01",
+      "D06"
+    ],
+    "kept": true
+  },
+  {
+    "iteration": 3,
+    "summary": {
+      "score": 98.7,
+      "pass_rate": 94.7,
+      "passed": 18,
+      "total": 19,
+      "by_type": {
+        "answerable": 97.5,
+        "multi_document": 100.0,
+        "ambiguous": 100.0,
+        "must_refuse_topic": 100.0,
+        "out_of_scope": 100.0
+      },
+      "failure_categories": {
+        "prompt_defect": 1
+      },
+      "mode": "deterministic"
+    },
+    "changes": [
+      {
+        "category": "prompt_defect",
+        "change": "answer_sentences 6 -> 6; added prompt rule",
+        "why": "answers omitted key facts"
+      }
+    ],
+    "score_before": 98.7,
+    "score_after": 98.7,
+    "addressed_failures": [
+      "D06"
+    ],
+    "kept": false
+  }
+]

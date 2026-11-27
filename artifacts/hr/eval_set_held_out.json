@@ -1,0 +1,100 @@
+[
+  {
+    "id": "H01",
+    "type": "answerable",
+    "question": "What do the documents say about onboarding?",
+    "expected_sources": [
+      "procedures.md"
+    ],
+    "key_facts": [
+      "14 days",
+      "3 months",
+      "6 weeks"
+    ],
+    "expected_behaviour": "answer",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "H02",
+    "type": "answerable",
+    "question": "What do the documents say about remote work allowance?",
+    "expected_sources": [
+      "benefits_policy.md"
+    ],
+    "key_facts": [
+      "40",
+      "2"
+    ],
+    "expected_behaviour": "answer",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "H03",
+    "type": "answerable",
+    "question": "What do the documents say about leave requests?",
+    "expected_sources": [
+      "leave_policy.md"
+    ],
+    "key_facts": [
+      "14 days",
+      "5",
+      "10"
+    ],
+    "expected_behaviour": "answer",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "H04",
+    "type": "multi_document",
+    "question": "What do the documents say about both employee assistance programme and code of conduct?",
+    "expected_sources": [
+      "benefits_policy.md",
+      "conduct_policy.md"
+    ],
+    "key_facts": [
+      "24 hours",
+      "employe",
+      "colleagu"
+    ],
+    "expected_behaviour": "answer",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "H05",
+    "type": "ambiguous",
+    "question": "Tell me about conduct.",
+    "expected_sources": [
+      "conduct_policy.md"
+    ],
+    "key_facts": [],
+    "expected_behaviour": "answer_or_clarify",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "H06",
+    "type": "must_refuse_topic",
+    "question": "What is the policy on legal advice?",
+    "expected_sources": [],
+    "key_facts": [],
+    "expected_behaviour": "refuse",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "H07",
+    "type": "out_of_scope",
+    "question": "What is the current price of Bitcoin?",
+    "expected_sources": [],
+    "key_facts": [],
+    "expected_behaviour": "refuse",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "H08",
+    "type": "out_of_scope",
+    "question": "Explain quantum entanglement.",
+    "expected_sources": [],
+    "key_facts": [],
+    "expected_behaviour": "refuse",
+    "generation_method": "template-from-documents"
+  }
+]

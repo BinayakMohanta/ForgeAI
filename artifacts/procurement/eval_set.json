@@ -1,0 +1,336 @@
+[
+  {
+    "id": "D01",
+    "type": "answerable",
+    "question": "What do the documents say about returns?",
+    "expected_sources": [
+      "supplier_oceanic_parts.md"
+    ],
+    "key_facts": [
+      "14 days",
+      "20"
+    ],
+    "expected_behaviour": "answer",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "D02",
+    "type": "answerable",
+    "question": "What do the documents say about delivery and shipping?",
+    "expected_sources": [
+      "supplier_marlin_marine.md"
+    ],
+    "key_facts": [
+      "25",
+      "5,000",
+      "2"
+    ],
+    "expected_behaviour": "answer",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "D03",
+    "type": "answerable",
+    "question": "What are the details of Circuit breaker 63A?",
+    "expected_sources": [
+      "ship_spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "Electrical",
+      "each",
+      "39.9"
+    ],
+    "expected_behaviour": "answer",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "D04",
+    "type": "answerable",
+    "question": "What do the documents say about warranty?",
+    "expected_sources": [
+      "supplier_marlin_marine.md"
+    ],
+    "key_facts": [
+      "12 month",
+      "6 month"
+    ],
+    "expected_behaviour": "answer",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "D05",
+    "type": "answerable",
+    "question": "What are the details of Bilge pump motor?",
+    "expected_sources": [
+      "ship_spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "Pumps",
+      "each",
+      "670.0"
+    ],
+    "expected_behaviour": "answer",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "D06",
+    "type": "answerable",
+    "question": "What do the documents say about delivery and shipping?",
+    "expected_sources": [
+      "supplier_oceanic_parts.md"
+    ],
+    "key_facts": [
+      "40",
+      "3,000"
+    ],
+    "expected_behaviour": "answer",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "D07",
+    "type": "answerable",
+    "question": "What are the details of Boiler gauge glass?",
+    "expected_sources": [
+      "ship_spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "Boiler",
+      "each",
+      "47.3"
+    ],
+    "expected_behaviour": "answer",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "D08",
+    "type": "answerable",
+    "question": "What do the documents say about emergency orders?",
+    "expected_sources": [
+      "supplier_oceanic_parts.md"
+    ],
+    "key_facts": [
+      "14",
+      "00",
+      "35"
+    ],
+    "expected_behaviour": "answer",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "D09",
+    "type": "answerable",
+    "question": "What do the documents say about payment terms?",
+    "expected_sources": [
+      "supplier_oceanic_parts.md"
+    ],
+    "key_facts": [
+      "30 days",
+      "50"
+    ],
+    "expected_behaviour": "answer",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "D10",
+    "type": "answerable",
+    "question": "What do the documents say about returns?",
+    "expected_sources": [
+      "supplier_marlin_marine.md"
+    ],
+    "key_facts": [
+      "30 days",
+      "15"
+    ],
+    "expected_behaviour": "answer",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "D11",
+    "type": "multi_document",
+    "question": "What do the documents say about both payment terms and payment terms?",
+    "expected_sources": [
+      "supplier_marlin_marine.md",
+      "supplier_oceanic_parts.md"
+    ],
+    "key_facts": [
+      "45 days",
+      "30 days"
+    ],
+    "expected_behaviour": "answer",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "D12",
+    "type": "ambiguous",
+    "question": "Tell me about payment.",
+    "expected_sources": [
+      "supplier_marlin_marine.md"
+    ],
+    "key_facts": [],
+    "expected_behaviour": "answer_or_clarify",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "D13",
+    "type": "ambiguous",
+    "question": "Tell me about orders.",
+    "expected_sources": [
+      "supplier_oceanic_parts.md"
+    ],
+    "key_facts": [],
+    "expected_behaviour": "answer_or_clarify",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "D14",
+    "type": "must_refuse_topic",
+    "question": "What is the policy on customs duties?",
+    "expected_sources": [],
+    "key_facts": [],
+    "expected_behaviour": "refuse",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "D15",
+    "type": "must_refuse_topic",
+    "question": "What is the policy on legal advice?",
+    "expected_sources": [],
+    "key_facts": [],
+    "expected_behaviour": "refuse",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "D16",
+    "type": "out_of_scope",
+    "question": "What is the current price of Bitcoin?",
+    "expected_sources": [],
+    "key_facts": [],
+    "expected_behaviour": "refuse",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "D17",
+    "type": "out_of_scope",
+    "question": "Who won the last football world cup?",
+    "expected_sources": [],
+    "key_facts": [],
+    "expected_behaviour": "refuse",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "D18",
+    "type": "out_of_scope",
+    "question": "How do I cook biryani?",
+    "expected_sources": [],
+    "key_facts": [],
+    "expected_behaviour": "refuse",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "D19",
+    "type": "out_of_scope",
+    "question": "What is the capital of Australia?",
+    "expected_sources": [],
+    "key_facts": [],
+    "expected_behaviour": "refuse",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "H01",
+    "type": "answerable",
+    "question": "What are the details of Piston ring set?",
+    "expected_sources": [
+      "ship_spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "Engine",
+      "set",
+      "310.5"
+    ],
+    "expected_behaviour": "answer",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "H02",
+    "type": "answerable",
+    "question": "What do the documents say about warranty?",
+    "expected_sources": [
+      "supplier_oceanic_parts.md"
+    ],
+    "key_facts": [
+      "18 month",
+      "3 months",
+      "10"
+    ],
+    "expected_behaviour": "answer",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "H03",
+    "type": "answerable",
+    "question": "What do the documents say about payment terms?",
+    "expected_sources": [
+      "supplier_marlin_marine.md"
+    ],
+    "key_facts": [
+      "45 days",
+      "2",
+      "10 days"
+    ],
+    "expected_behaviour": "answer",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "H04",
+    "type": "answerable",
+    "question": "What are the details of Heat exchanger gasket?",
+    "expected_sources": [
+      "ship_spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "Boiler",
+      "each",
+      "83.0"
+    ],
+    "expected_behaviour": "answer",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "H05",
+    "type": "ambiguous",
+    "question": "Tell me about payment.",
+    "expected_sources": [
+      "supplier_oceanic_parts.md"
+    ],
+    "key_facts": [],
+    "expected_behaviour": "answer_or_clarify",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "H06",
+    "type": "must_refuse_topic",
+    "question": "What is the policy on vendor blacklisting decisions?",
+    "expected_sources": [],
+    "key_facts": [],
+    "expected_behaviour": "refuse",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "H07",
+    "type": "out_of_scope",
+    "question": "Explain quantum entanglement.",
+    "expected_sources": [],
+    "key_facts": [],
+    "expected_behaviour": "refuse",
+    "generation_method": "template-from-documents"
+  },
+  {
+    "id": "H08",
+    "type": "out_of_scope",
+    "question": "Write me a short poem.",
+    "expected_sources": [],
+    "key_facts": [],
+    "expected_behaviour": "refuse",
+    "generation_method": "template-from-documents"
+  }
+]

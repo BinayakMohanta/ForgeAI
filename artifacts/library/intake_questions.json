@@ -1,0 +1,18 @@
+[
+  {
+    "key": "audience",
+    "question": "Who will use this agent (role / audience)?"
+  },
+  {
+    "key": "tone",
+    "question": "What tone should the agent use (e.g. formal, friendly, concise)?"
+  },
+  {
+    "key": "refuse",
+    "question": "The folder contains: borrowing_policy.md, digital_resources.md, study_rooms.md. Which topics must the agent refuse (comma separated)?"
+  },
+  {
+    "key": "citations",
+    "question": "Should every answer cite its source document? (yes/no)"
+  }
+]

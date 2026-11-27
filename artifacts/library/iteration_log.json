@@ -1,0 +1,132 @@
+[
+  {
+    "iteration": 0,
+    "summary": {
+      "score": 81.8,
+      "pass_rate": 75.0,
+      "passed": 12,
+      "total": 16,
+      "by_type": {
+        "answerable": 94.5,
+        "multi_document": 71.0,
+        "ambiguous": 100.0,
+        "must_refuse_topic": 50.0,
+        "out_of_scope": 75.0
+      },
+      "failure_categories": {
+        "prompt_defect": 2,
+        "hallucination": 2
+      },
+      "mode": "deterministic"
+    },
+    "changes": []
+  },
+  {
+    "iteration": 1,
+    "summary": {
+      "score": 86.8,
+      "pass_rate": 87.5,
+      "passed": 14,
+      "total": 16,
+      "by_type": {
+        "answerable": 100.0,
+        "multi_document": 94.0,
+        "ambiguous": 100.0,
+        "must_refuse_topic": 50.0,
+        "out_of_scope": 75.0
+      },
+      "failure_categories": {
+        "hallucination": 2
+      },
+      "mode": "deterministic"
+    },
+    "changes": [
+      {
+        "category": "hallucination",
+        "change": "min_score 0.08 -> 0.128; added prompt rule",
+        "why": "raise refusal threshold, tighten grounding rule"
+      },
+      {
+        "category": "prompt_defect",
+        "change": "answer_sentences 2 -> 4; added prompt rule",
+        "why": "answers omitted key facts"
+      }
+    ],
+    "score_before": 81.8,
+    "score_after": 86.8,
+    "addressed_failures": [
+      "D04",
+      "D08",
+      "D11",
+      "D16"
+    ],
+    "kept": true
+  },
+  {
+    "iteration": 2,
+    "summary": {
+      "score": 94.6,
+      "pass_rate": 93.8,
+      "passed": 15,
+      "total": 16,
+      "by_type": {
+        "answerable": 87.5,
+        "multi_document": 94.0,
+        "ambiguous": 100.0,
+        "must_refuse_topic": 100.0,
+        "out_of_scope": 100.0
+      },
+      "failure_categories": {
+        "wrong_refusal": 1
+      },
+      "mode": "deterministic"
+    },
+    "changes": [
+      {
+        "category": "hallucination",
+        "change": "min_score 0.128 -> 0.205; added prompt rule",
+        "why": "raise refusal threshold, tighten grounding rule"
+      }
+    ],
+    "score_before": 86.8,
+    "score_after": 94.6,
+    "addressed_failures": [
+      "D11",
+      "D16"
+    ],
+    "kept": true
+  },
+  {
+    "iteration": 3,
+    "summary": {
+      "score": 86.8,
+      "pass_rate": 87.5,
+      "passed": 14,
+      "total": 16,
+      "by_type": {
+        "answerable": 100.0,
+        "multi_document": 94.0,
+        "ambiguous": 100.0,
+        "must_refuse_topic": 50.0,
+        "out_of_scope": 75.0
+      },
+      "failure_categories": {
+        "hallucination": 2
+      },
+      "mode": "deterministic"
+    },
+    "changes": [
+      {
+        "category": "wrong_refusal",
+        "change": "min_score 0.205 -> 0.123",
+        "why": "lower refusal threshold so supported questions are answered"
+      }
+    ],
+    "score_before": 94.6,
+    "score_after": 86.8,
+    "addressed_failures": [
+      "D06"
+    ],
+    "kept": false
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "key": "tone",
+    "question": "What tone should the agent use (e.g. formal, friendly, concise)?"
+  },
+  {
+    "key": "refuse",
+    "question": "The folder contains: ship_spares_catalogue.csv, supplier_marlin_marine.md, supplier_oceanic_parts.md. Which topics must the agent refuse (comma separated)?"
+  },
+  {
+    "key": "citations",
+    "question": "Should every answer cite its source document? (yes/no)"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "key": "tone",
+    "question": "What tone should the agent use (e.g. formal, friendly, concise)?"
+  },
+  {
+    "key": "refuse",
+    "question": "The folder contains: benefits_policy.md, conduct_policy.md, leave_policy.md, procedures.md. Which topics must the agent refuse (comma separated)?"
+  },
+  {
+    "key": "citations",
+    "question": "Should every answer cite its source document? (yes/no)"
+  }
+]
